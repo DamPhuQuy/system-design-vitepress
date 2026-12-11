@@ -1,4 +1,4 @@
-name: Deploy VitePress site to GitHub Pages
+name: Deploy Fumadocs site to GitHub Pages
 
 on:
   push:
@@ -27,9 +27,9 @@ jobs:
           cache: npm
       - name: Install dependencies
         run: npm ci
-      - name: Build with VitePress
+      - name: Build with Fumadocs
         env:
-          VITEPRESS_BASE: /system-design-vitepress/
+          DOCS_BASE: /system-design-vitepress/
         run: npm run build
       - name: Verify built site
         run: npm run verify -- --dist dist --base /system-design-vitepress/

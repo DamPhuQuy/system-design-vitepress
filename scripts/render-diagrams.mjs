@@ -9,10 +9,10 @@ import { chromium } from "playwright-core";
 
 const projectRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const docsRoot = resolve(projectRoot, "docs");
-const publicRoot = resolve(docsRoot, "public");
+const publicRoot = resolve(projectRoot, "public");
 const diagramsRoot = resolve(publicRoot, "diagrams");
 const temporaryRoot = resolve(publicRoot, `.diagrams-${process.pid}`);
-const manifestPath = resolve(docsRoot, ".vitepress", "diagrams.json");
+const manifestPath = resolve(projectRoot, "book", "diagrams.json");
 const markdown = new MarkdownIt();
 
 function sha256(value) {
@@ -112,7 +112,7 @@ try {
     await rename(resolve(temporaryRoot, fileName), resolve(diagramsRoot, fileName));
   }
   await rename(temporaryManifest, manifestPath);
-  console.log(`Rendered ${diagramSources.size} diagrams into docs/public/diagrams`);
+  console.log(`Rendered ${diagramSources.size} diagrams into public/diagrams`);
 } finally {
   if (browser) await browser.close();
   server.close();

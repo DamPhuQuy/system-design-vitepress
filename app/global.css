@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+.book-content :is(h1, h2, h3, h4, a[id]) {
+  scroll-margin-top: 5rem;
+}
+
+.book-content .heading-anchor {
+  opacity: 0;
+  text-decoration: none;
+}
+
+.book-content :is(h1, h2, h3, h4):hover .heading-anchor,
+.book-content .heading-anchor:focus-visible {
+  opacity: 1;
+}
+
+.book-content table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.book-content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.25rem;
+}
+
+.book-content .book-diagram {
+  border: 1px solid var(--color-fd-border);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.book-content .book-diagram > img {
+  width: 100%;
+  background: white;
+  padding: 0.875rem;
+  margin: 0;
+}
+
+.book-diagram-source {
+  padding: 0.5rem 0.875rem;
+}
+
+.book-diagram-source summary {
+  cursor: pointer;
+}
+
+.dark .book-content .shiki,
+.dark .book-content .shiki span {
+  color: var(--shiki-dark);
+  background-color: var(--shiki-dark-bg);
+}

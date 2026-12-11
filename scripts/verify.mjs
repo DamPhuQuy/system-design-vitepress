@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto'
 import { readdir, readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
 import process from 'node:process'
+import { pageUrl } from '../book/paths.mjs'
 
 const projectRoot = process.cwd()
 const docsRoot = path.join(projectRoot, 'docs')
@@ -53,18 +54,6 @@ function attributes(tag) {
   return result
 }
 
-function pageOutputPath(pagePath) {
-  const relative = pagePath.replace(/^docs\//, '').replace(/\.md$/i, '.html')
-  return path.join(projectRoot, 'dist', relative)
-}
-
-function routeFor(pagePath) {
-  let route = `/${pagePath.replace(/^docs\//, '').replace(/\.md$/i, '')}`
-  if (route === '/index') route = '/'
-  else if (route.endsWith('/index')) route = route.slice(0, -5) || '/'
-  return route
-}
-
 async function verifySource(manifest) {
   const pageBuffers = []
   const pagePaths = new Set()
@@ -104,14 +93,13 @@ async function verifySource(manifest) {
   }
 
   console.log(`Source integrity passed: ${manifest.pages.length} pages, ${combined.length} bytes, SHA-256 ${combinedHash}`)
-  return { pagePaths, combined }
+  return combined
 }
 
 async function listMarkdown(directory, relative = '') {
   const entries = await readdir(directory, { withFileTypes: true })
   const files = []
   for (const entry of entries) {
-    if (entry.name === '.vitepress') continue
     const child = path.join(directory, entry.name)
     const childRelative = path.join(relative, entry.name)
     if (entry.isDirectory()) files.push(...await listMarkdown(child, childRelative))
@@ -131,7 +119,7 @@ async function exists(filePath) {
 function getRenderedAnchors(html) {
   const anchors = new Set()
   const duplicates = new Set()
-  for (const match of html.matchAll(/\bid\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) {
+  for (const match of html.matchAll(/\sid\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) {
     const id = decodeHtml(match[1] ?? match[2] ?? '')
     if (anchors.has(id)) duplicates.add(id)
     anchors.add(id)
@@ -140,7 +128,7 @@ function getRenderedAnchors(html) {
   return anchors
 }
 
-async function verifyRendered(manifest, pagePaths) {
+async function verifyRendered(manifest, combined) {
   const distRoot = path.resolve(projectRoot, distArg ?? 'dist')
   const pages = new Map()
   const routeMap = new Map()
@@ -150,30 +138,37 @@ async function verifyRendered(manifest, pagePaths) {
   }
 
   for (const page of manifest.pages) {
-    const htmlPath = pageOutputPath(page.path).replace(path.join(projectRoot, 'dist'), distRoot)
+    const route = pageUrl(page.path)
+    const htmlPath = path.join(distRoot, route, 'index.html')
     if (!(await exists(htmlPath))) fail(`Rendered page is missing: ${path.relative(distRoot, htmlPath)}`)
     const html = await readFile(htmlPath, 'utf8')
     const anchors = getRenderedAnchors(html)
     for (const id of page.anchors ?? []) {
       if (!anchors.has(id)) fail(`Explicit source anchor #${id} is missing from rendered page ${page.path}`)
     }
-    pages.set(page.path, { page, html, anchors, htmlPath })
-    const route = routeFor(page.path)
+    pages.set(page.path, { page, html, anchors })
     routeMap.set(route, page.path)
-    routeMap.set(`${route.replace(/\/$/, '')}/`, page.path)
-    routeMap.set(`${route.replace(/\/$/, '')}.html`, page.path)
-    if (route.endsWith('/')) routeMap.set(`${route}index.html`, page.path)
+    routeMap.set(`${route}index.html`, page.path)
+    const legacyPath = page.path.replace(/\.md$/, '.html')
+    if (path.posix.basename(legacyPath) !== 'index.html') {
+      const redirect = await readFile(path.join(distRoot, legacyPath), 'utf8')
+      const target = `${base}${route.slice(1)}`
+      if (!redirect.includes(`location.replace(${JSON.stringify(target)} + location.search + location.hash)`)) {
+        fail(`Legacy URL does not preserve fragments: ${legacyPath}`)
+      }
+    }
   }
 
   let linkCount = 0
   const renderedFragmentCounts = new Map()
   const failures = []
   for (const { page, html } of pages.values()) {
-    const currentRoute = routeFor(page.path)
+    const currentRoute = pageUrl(page.path)
     const elements = [...html.matchAll(/<(a|img|source|script|link)\b[^>]*>/gi)]
     for (const match of elements) {
       const attrs = attributes(match[0])
       const element = match[1].toLowerCase()
+      if (element === 'link' && ['preconnect', 'dns-prefetch'].includes(attrs.get('rel'))) continue
       const href = element === 'a' ? attrs.get('href') : attrs.get('src') ?? attrs.get('href')
       if (!href || /^(?:https?:|mailto:|tel:|data:|javascript:)/i.test(href)) continue
       if (href.startsWith('//')) continue
@@ -181,7 +176,7 @@ async function verifyRendered(manifest, pagePaths) {
 
       let destination
       try {
-        destination = new URL(href, `https://vitepress.invalid${base}${currentRoute.replace(/^\//, '')}`)
+        destination = new URL(href, `https://docs.invalid${base}${currentRoute.slice(1)}`)
       } catch {
         failures.push(`${page.path}: invalid href ${href}`)
         continue
@@ -192,9 +187,8 @@ async function verifyRendered(manifest, pagePaths) {
         continue
       }
 
-      let route = `/${decodeURIComponent(destination.pathname.slice(base.length))}`
-      if (route === '//') route = '/'
-      const targetPage = routeMap.get(route) ?? routeMap.get(route.replace(/\.html$/, '')) ?? routeMap.get(`${route.replace(/\/$/, '')}/`)
+      const route = `/${decodeURIComponent(destination.pathname.slice(base.length))}`
+      const targetPage = routeMap.get(route)
       if (!targetPage) {
         const relative = decodeURIComponent(destination.pathname.slice(base.length)).replace(/^\/+/, '')
         const assetPath = path.resolve(distRoot, relative)
@@ -216,7 +210,10 @@ async function verifyRendered(manifest, pagePaths) {
   if (failures.length) fail(`Rendered internal links failed (${failures.length}):\n${failures.slice(0, 30).join('\n')}`)
   console.log(`Rendered links passed: ${pages.size} pages, ${linkCount} in-site links, base ${base}`)
 
-  const fullSource = (await verifySource(manifest)).combined.toString('utf8')
+  const searchIndex = JSON.parse(await readFile(path.join(distRoot, 'search-index.json'), 'utf8'))
+  if (searchIndex.type !== 'advanced') fail('Fumadocs search index is missing or invalid')
+
+  const fullSource = combined.toString('utf8')
   const sourceFragmentCounts = new Map()
   for (const match of fullSource.matchAll(/\]\(#([^\s)]+)/g)) {
     const id = decodeURIComponent(match[1])
@@ -254,8 +251,8 @@ async function main() {
   if (!manifest.source || !Array.isArray(manifest.pages) || manifest.pages.length === 0) {
     fail('book.json must contain source metadata and a non-empty ordered pages array')
   }
-  const { pagePaths } = await verifySource(manifest)
-  if (distArg) await verifyRendered(manifest, pagePaths)
+  const combined = await verifySource(manifest)
+  if (distArg) await verifyRendered(manifest, combined)
   else console.log('Pass --dist <directory> to verify the rendered site and in-page links.')
 }
 

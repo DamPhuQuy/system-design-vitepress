@@ -1,6 +1,4 @@
 node_modules/
 dist/
-docs/.vitepress/cache/
-docs/.vitepress/.temp/
-.vitepress/cache/
+.next/
 .DS_Store

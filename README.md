@@ -1,4 +1,4 @@
-# System design · VitePress
+# System design · Fumadocs
 
 This project contains the English book and a ready-to-read static site. The 270 Markdown pages follow the original order. Each chapter and appendix has a landing page. Each level-three section inside a chapter or appendix has its own file. The opening pages and original contents stay together in `docs/index.md`.
 
@@ -12,7 +12,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 Choose a chapter in the sidebar or use the original contents. Use Search to find a term across the book. The included build serves pages, the search index, diagram images and fonts locally. External references and the companion lab download use the URLs in the original book.
 
-## Run VitePress
+## Run Fumadocs
 
 Use Node.js 22.12 or newer and npm. Run these commands from the same directory.
 
@@ -21,7 +21,7 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by VitePress. To build the static site and preview that build, run the following commands.
+Open the local URL printed by Next.js. To build the static site and preview it at the domain root, run the following commands.
 
 ```sh
 npm run build
@@ -31,11 +31,11 @@ npm run preview
 The output is `dist/`. To host under a URL prefix, build with that prefix. This example uses a POSIX shell and a deployment at `/reading/`.
 
 ```sh
-VITEPRESS_BASE=/reading/ npm run build
+DOCS_BASE=/reading/ npm run build
 npm run verify -- --dist dist --base /reading/
 ```
 
-Publish the resulting files at that path. For a site served from the domain root, run the build with the default base.
+Publish the resulting files at that path. The GitHub Pages workflow uses `/system-design-vitepress/`. Existing `.html` section URLs redirect to the new directory URLs and keep their query strings and heading fragments.
 
 ## Locate a section and verify it
 
@@ -45,8 +45,9 @@ Publish the resulting files at that path. For a site served from the domain root
 | `docs/index.md` | Opening material and original contents |
 | `docs/chapters/` | Chapters 0–29, then Appendices A–D. Each directory contains its landing page and section files |
 | `book.json` | Ordered page paths, section titles, source byte ranges, SHA-256 hashes and original anchor IDs |
-| `docs/.vitepress/` | Site configuration, navigation, theme and Markdown renderers |
-| `docs/public/diagrams/` | Nine pre-rendered Mermaid images |
+| `app/` | Fumadocs layout, pages and static search endpoint |
+| `book/` | Manifest adapter, Markdown renderer and diagram lookup |
+| `public/diagrams/` | Nine pre-rendered Mermaid images |
 | `scripts/` | Split, verification and diagram regeneration commands |
 
 The split pages are consecutive byte ranges of the original Markdown. They retain its wording, blank lines, headings, original link text and targets, equations and code fences. At build time, the renderer resolves cross-page links to the page containing the original ID. This lets a link such as `#sec-20-4` open the correct page while the source Markdown remains byte-identical.
