@@ -1,0 +1,3214 @@
+{
+  "source": {
+    "path": "source/SystemDesign_EN.md",
+    "sha256": "02f0cc0dbd97ecd64de56f47594c2418d7eca72273a60fe44aa4b8fb02553c19",
+    "bytes": 1169924
+  },
+  "pages": [
+    {
+      "path": "index.md",
+      "title": "System design",
+      "group": "Introduction",
+      "sha256": "77d4109bb5139dc92c424008d84b7a272c798e967b277464ed2d290933c0fefb",
+      "bytes": 11198,
+      "sourceStart": 0,
+      "sourceEnd": 11198,
+      "anchors": [
+        "contents"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/index.md",
+      "title": "0. Backend and cloud foundations",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "af63e0c7b2392e72f3bf145b6dcbdc53a098536d14fe573229bf49477cc2e9fb",
+      "bytes": 8353,
+      "sourceStart": 11198,
+      "sourceEnd": 19551,
+      "anchors": [
+        "sd-0"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/01-0-1-from-values-in-code-to-bytes-on-the-wire.md",
+      "title": "0.1. From values in code to bytes on the wire",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "ddf6e45b2bb7fde2068c432f663ae7ed5334ff09690ab5c3e243c80d994060ef",
+      "bytes": 8104,
+      "sourceStart": 19551,
+      "sourceEnd": 27655,
+      "anchors": [
+        "sec-0-1"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/02-0-2-the-math-behind-a-measurement.md",
+      "title": "0.2. The math behind a measurement",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "959538a9a00fe914599f32dcd8c2bd44fbf6e394a32c147d1f5ebb3252176ec0",
+      "bytes": 7073,
+      "sourceStart": 27655,
+      "sourceEnd": 34728,
+      "anchors": [
+        "sec-0-2"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/03-0-3-linux-hardware-and-the-life-of-a-process.md",
+      "title": "0.3. Linux, hardware and the life of a process",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "bad62064d1cd4ce6a2548ac3d4fe5e1646a9676d306616c5e6a579cd1048bc5e",
+      "bytes": 17468,
+      "sourceStart": 34728,
+      "sourceEnd": 52196,
+      "anchors": [
+        "sec-0-3"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/04-0-4-concurrency-memory-and-i-o-from-first-principles.md",
+      "title": "0.4. Concurrency, memory and I/O from first principles",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "849081071c510db8baee50e8cfc30c6b4f2a906393425f9797eae0060b30c615",
+      "bytes": 44869,
+      "sourceStart": 52196,
+      "sourceEnd": 97065,
+      "anchors": [
+        "sec-0-4",
+        "runtime-bridge",
+        "single-thread-race",
+        "process-scope"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/05-0-5-networking-from-local-sockets-to-the-internet.md",
+      "title": "0.5. Networking from local sockets to the Internet",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "d483dd724c52c9c1a92da19e56c82cea1d19bc92de28103117b738daeac8406f",
+      "bytes": 15470,
+      "sourceStart": 97065,
+      "sourceEnd": 112535,
+      "anchors": [
+        "sec-0-5"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/06-0-6-dns-tls-http-and-reverse-proxies-from-first-principles.md",
+      "title": "0.6. DNS, TLS, HTTP and reverse proxies from first principles",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "fc7c842ec2d66dc78a6ab5c8cfeb13995e98006ad58de5d8d825c14add1a2477",
+      "bytes": 13298,
+      "sourceStart": 112535,
+      "sourceEnd": 125833,
+      "anchors": [
+        "sec-0-6"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/07-0-7-how-a-backend-handles-one-request.md",
+      "title": "0.7. How a backend handles one request",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "a2f677546503f1095416daea55b5a268d90b44b7c888577b8d3bdbfdc632665f",
+      "bytes": 16414,
+      "sourceStart": 125833,
+      "sourceEnd": 142247,
+      "anchors": [
+        "sec-0-7"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/08-0-8-identity-sessions-and-access-control.md",
+      "title": "0.8. Identity, sessions and access control",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "d7d35a257055ad570a3d2a703f802bc62da3fcb35a22172d4f33f8ae05c756dc",
+      "bytes": 16745,
+      "sourceStart": 142247,
+      "sourceEnd": 158992,
+      "anchors": [
+        "sec-0-8"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/09-0-9-relational-data-and-sql-from-scratch.md",
+      "title": "0.9. Relational data and SQL from scratch",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "ee5ed1c17dd937ea1cbc1c9ecda9fd28f375da29ef741a58ecdda064b76b488b",
+      "bytes": 14984,
+      "sourceStart": 158992,
+      "sourceEnd": 173976,
+      "anchors": [
+        "sec-0-9"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/10-0-10-how-databases-execute-isolate-and-persist-work.md",
+      "title": "0.10. How databases execute, isolate and persist work",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "6c025b65e4adb4ac3db5ff0d0771fec0c52d3925d1aca207a9c0bbbcacffd82a",
+      "bytes": 15615,
+      "sourceStart": 173976,
+      "sourceEnd": 189591,
+      "anchors": [
+        "sec-0-10"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/11-0-11-from-source-code-to-a-running-container.md",
+      "title": "0.11. From source code to a running container",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "3d07c989ed98416aa6d001dc2123436925b66b6b9239f639816b9e5aeafbdad0",
+      "bytes": 15666,
+      "sourceStart": 189591,
+      "sourceEnd": 205257,
+      "anchors": [
+        "sec-0-11"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/12-0-12-deployments-infrastructure-as-code-and-everyday-operations.md",
+      "title": "0.12. Deployments, infrastructure as code and everyday operations",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "c6121b0aefb9e08bc6b9dd8aca49a28dccdc30ad47da08f598a1691000e794ff",
+      "bytes": 16356,
+      "sourceStart": 205257,
+      "sourceEnd": 221613,
+      "anchors": [
+        "sec-0-12"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/13-0-13-cloud-fundamentals-and-choosing-compute-and-storage.md",
+      "title": "0.13. Cloud fundamentals and choosing compute and storage",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "9e94bb5941abd1e74a5b38a024592c6eab5ad4132345c3fc3aad9e0b89785b18",
+      "bytes": 20142,
+      "sourceStart": 221613,
+      "sourceEnd": 241755,
+      "anchors": [
+        "sec-0-13"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/14-0-14-cloud-networking-identity-and-failure-domains.md",
+      "title": "0.14. Cloud networking, identity, and failure domains",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "fa051f8710b7a4540258176df78ed6eb2cd73eb7d18825e3deb36874c16b9492",
+      "bytes": 22001,
+      "sourceStart": 241755,
+      "sourceEnd": 263756,
+      "anchors": [
+        "sec-0-14"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/15-0-15-what-changes-when-work-crosses-a-process-boundary.md",
+      "title": "0.15. What changes when work crosses a process boundary?",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "02df9d650daedb659b0360c9a219b1203137f320369bba34a4f9e1fc1ffe63eb",
+      "bytes": 12141,
+      "sourceStart": 263756,
+      "sourceEnd": 275897,
+      "anchors": [
+        "sec-0-15"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/16-0-16-lab-lose-a-reply-after-commit.md",
+      "title": "0.16. Lab. Lose a reply after commit",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "ef3d4c4d4d5abb667c56daa02768876203298bccf002a8b9b1ba113adb583799",
+      "bytes": 9354,
+      "sourceStart": 275897,
+      "sourceEnd": 285251,
+      "anchors": [
+        "sec-0-16"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/17-0-17-take-a-backend-from-one-machine-to-the-cloud.md",
+      "title": "0.17. Take a backend from one machine to the cloud",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "b41f0bd1b388db0f939c2dca4fed1615f8e5e22ab41c7ac7f467a4172456658c",
+      "bytes": 9077,
+      "sourceStart": 285251,
+      "sourceEnd": 294328,
+      "anchors": [
+        "sec-0-17"
+      ]
+    },
+    {
+      "path": "chapters/00-backend-and-cloud-foundations/18-0-18-readiness-problems-and-a-study-path.md",
+      "title": "0.18. Readiness problems and a study path",
+      "group": "0. Backend and cloud foundations",
+      "sha256": "69df3e24868b188597a79405d03d063d20ac72ebfa7c031bf6c9773910d5ee65",
+      "bytes": 8256,
+      "sourceStart": 294328,
+      "sourceEnd": 302584,
+      "anchors": [
+        "sec-0-18"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/index.md",
+      "title": "1. What can a user rely on?",
+      "group": "1. What can a user rely on?",
+      "sha256": "7feb4734ae31e4793be1399c0bd1de3d1d1e2a39710b971eb769edbc14ece410",
+      "bytes": 355,
+      "sourceStart": 302584,
+      "sourceEnd": 302939,
+      "anchors": [
+        "sd-1"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/01-1-1-turn-a-requirement-into-a-test.md",
+      "title": "1.1. Turn a requirement into a test",
+      "group": "1. What can a user rely on?",
+      "sha256": "5bf7b8a234dad05273e8a55b87a82bc97dd340498c2d319a47ecb1a1417d8935",
+      "bytes": 2572,
+      "sourceStart": 302939,
+      "sourceEnd": 305511,
+      "anchors": [
+        "sec-1-1"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/02-1-2-model-state-before-drawing-servers.md",
+      "title": "1.2. Model state before drawing servers",
+      "group": "1. What can a user rely on?",
+      "sha256": "30187e0619f08b51688579fa6c2c9c001a29ccfb1f2acc27dbe2af18c6ef723c",
+      "bytes": 1136,
+      "sourceStart": 305511,
+      "sourceEnd": 306647,
+      "anchors": [
+        "sec-1-2"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/03-1-3-specify-the-contract-and-failure-model.md",
+      "title": "1.3. Specify the contract and failure model",
+      "group": "1. What can a user rely on?",
+      "sha256": "3548657810541a29d8039b47d5348e294744d649d0f685fdd0f433259267f0fb",
+      "bytes": 992,
+      "sourceStart": 306647,
+      "sourceEnd": 307639,
+      "anchors": [
+        "sec-1-3"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/04-1-4-write-a-one-page-design.md",
+      "title": "1.4. Write a one-page design",
+      "group": "1. What can a user rely on?",
+      "sha256": "e39025d22bcbb71fafaf9fadf42a16ebaca1169ecb840ce99a030013e9b4a18e",
+      "bytes": 557,
+      "sourceStart": 307639,
+      "sourceEnd": 308196,
+      "anchors": [
+        "sec-1-4"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/05-1-5-product-quality-and-user-outcomes.md",
+      "title": "1.5. Product quality and user outcomes",
+      "group": "1. What can a user rely on?",
+      "sha256": "0af24579da728045bbb3e419d0b945defcb961dc0f0317cf29528303ad94839b",
+      "bytes": 2350,
+      "sourceStart": 308196,
+      "sourceEnd": 310546,
+      "anchors": [
+        "sec-1-5"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/06-1-6-draw-views-for-different-readers.md",
+      "title": "1.6. Draw views for different readers",
+      "group": "1. What can a user rely on?",
+      "sha256": "d3ee775675aeb297980d11b01d2d844088e6d8973dd6eec12a74fe29235e9281",
+      "bytes": 1813,
+      "sourceStart": 310546,
+      "sourceEnd": 312359,
+      "anchors": [
+        "sec-1-6"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/07-1-7-decide-between-competing-goals.md",
+      "title": "1.7. Decide between competing goals",
+      "group": "1. What can a user rely on?",
+      "sha256": "aebd888af751bc08bb4bdff16b72176b21f837f31ed851c898024c196e84892a",
+      "bytes": 2144,
+      "sourceStart": 312359,
+      "sourceEnd": 314503,
+      "anchors": [
+        "sec-1-7"
+      ]
+    },
+    {
+      "path": "chapters/01-what-can-a-user-rely-on/08-1-8-prove-an-invariant-then-check-the-implementation.md",
+      "title": "1.8. Prove an invariant, then check the implementation",
+      "group": "1. What can a user rely on?",
+      "sha256": "23da065f2c2c24288e3746fb20bc674ac9a3af6a0f063fc70a51036d75810363",
+      "bytes": 1480,
+      "sourceStart": 314503,
+      "sourceEnd": 315983,
+      "anchors": [
+        "sec-1-8"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/index.md",
+      "title": "2. Estimate CPU, memory, storage, and bandwidth",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "21b94913289befa5fa5b897329f47c4e8ee7cb4f02b2464c6a67e29c14e7b28c",
+      "bytes": 356,
+      "sourceStart": 315983,
+      "sourceEnd": 316339,
+      "anchors": [
+        "sd-2"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/01-2-1-decide-what-to-count.md",
+      "title": "2.1. Decide what to count",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "0f39b4f56c29ae72601f458478d93b7d1837a928ed4ad06aaac9322e1abdaed4",
+      "bytes": 1317,
+      "sourceStart": 316339,
+      "sourceEnd": 317656,
+      "anchors": [
+        "sec-2-1"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/02-2-2-price-each-request-in-units-of-work.md",
+      "title": "2.2. Price each request in units of work",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "1a77019d4d0d3eb26653771fe5c4520fb9c456263792c7f5cd094e7d07c68a01",
+      "bytes": 1540,
+      "sourceStart": 317656,
+      "sourceEnd": 319196,
+      "anchors": [
+        "sec-2-2"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/03-2-3-estimate-space-and-time-to-exhaustion.md",
+      "title": "2.3. Estimate space and time to exhaustion",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "9a0bf35c9852023f0846a8ff51195800d446350919ad3395f841b27fe3f2b013",
+      "bytes": 2092,
+      "sourceStart": 319196,
+      "sourceEnd": 321288,
+      "anchors": [
+        "sec-2-3"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/04-2-4-follow-the-bytes.md",
+      "title": "2.4. Follow the bytes",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "c571c1bcc891e304e8e583395dc890ec7d99ae1aaa2a3c1bb77d20d1fe964c8e",
+      "bytes": 653,
+      "sourceStart": 321288,
+      "sourceEnd": 321941,
+      "anchors": [
+        "sec-2-4"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/05-2-5-forecast-from-observations.md",
+      "title": "2.5. Forecast from observations",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "167b27c9e0311b064c815192e2b42b04764ec5936be28691b50ecc51d3253dae",
+      "bytes": 1731,
+      "sourceStart": 321941,
+      "sourceEnd": 323672,
+      "anchors": [
+        "sec-2-5"
+      ]
+    },
+    {
+      "path": "chapters/02-estimate-cpu-memory-storage-and-bandwidth/06-2-6-budget-for-scaling-delay.md",
+      "title": "2.6. Budget for scaling delay",
+      "group": "2. Estimate CPU, memory, storage, and bandwidth",
+      "sha256": "3987f62f4fef989861edcdc3d8c7d0d762757b91dfaf7d6a254981132a112a5f",
+      "bytes": 1321,
+      "sourceStart": 323672,
+      "sourceEnd": 324993,
+      "anchors": [
+        "sec-2-6"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/index.md",
+      "title": "3. Why requests slow down before capacity runs out",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "6e36d252f33196af734793ed54c4ca73600918277f696b9070f42a0bc9e2ccc7",
+      "bytes": 359,
+      "sourceStart": 324993,
+      "sourceEnd": 325352,
+      "anchors": [
+        "sd-3"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/01-3-1-count-work-and-apply-little-s-law.md",
+      "title": "3.1. Count work and apply Little’s law",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "97c337b9126a4625f29318cdcf0ebd010c0d9c8264418b04289e3ce11761ec58",
+      "bytes": 1938,
+      "sourceStart": 325352,
+      "sourceEnd": 327290,
+      "anchors": [
+        "sec-3-1"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/02-3-2-find-the-bottleneck.md",
+      "title": "3.2. Find the bottleneck",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "289abc66363a528ad57456226c7671ee2823b6a2de42fa5dafd6c475f516932a",
+      "bytes": 1818,
+      "sourceStart": 327290,
+      "sourceEnd": 329108,
+      "anchors": [
+        "sec-3-2"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/03-3-3-explain-the-latency-curve-with-one-queue.md",
+      "title": "3.3. Explain the latency curve with one queue",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "c94451b092595e534d6108049082fa07e69ce21312ecdabf65f5da41cafb66a4",
+      "bytes": 2382,
+      "sourceStart": 329108,
+      "sourceEnd": 331490,
+      "anchors": [
+        "sec-3-3"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/04-3-4-find-the-critical-path.md",
+      "title": "3.4. Find the critical path",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "a72e277856ee74250f8700b110f9cd5875a744ea1547c0b3a6032f1dd15bc84f",
+      "bytes": 1048,
+      "sourceStart": 331490,
+      "sourceEnd": 332538,
+      "anchors": [
+        "sec-3-4"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/05-3-5-run-a-queue-simulation-in-python-3.md",
+      "title": "3.5. Run a queue simulation in Python 3",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "fd931463cc4ff4776b4b8c1d85cf91559de02c6f04f4dbc653ff7fb08ad0fe47",
+      "bytes": 1641,
+      "sourceStart": 332538,
+      "sourceEnd": 334179,
+      "anchors": [
+        "sec-3-5"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/06-3-6-match-the-model-to-the-measurements.md",
+      "title": "3.6. Match the model to the measurements",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "bf21ef56dd3670d6404a4162fc9c5a2cfa9a68262c306085a03d0442ca6cf781",
+      "bytes": 3163,
+      "sourceStart": 334179,
+      "sourceEnd": 337342,
+      "anchors": [
+        "sec-3-6"
+      ]
+    },
+    {
+      "path": "chapters/03-why-requests-slow-down-before-capacity-runs-out/07-3-7-how-long-can-a-request-wait-for-a-worker.md",
+      "title": "3.7. How long can a request wait for a worker?",
+      "group": "3. Why requests slow down before capacity runs out",
+      "sha256": "2982cac14f5a0ed84a68aad29f8dc197d11aca8f9f9744f2d0bb171f7ec10166",
+      "bytes": 2320,
+      "sourceStart": 337342,
+      "sourceEnd": 339662,
+      "anchors": [
+        "sec-3-7"
+      ]
+    },
+    {
+      "path": "chapters/04-from-a-click-to-the-last-byte/index.md",
+      "title": "4. From a click to the last byte",
+      "group": "4. From a click to the last byte",
+      "sha256": "75b5b0f453ce5cac0394e63089e7a426050c031908c3aaebb38f8e3b031be4d8",
+      "bytes": 549,
+      "sourceStart": 339662,
+      "sourceEnd": 340211,
+      "anchors": [
+        "sd-4"
+      ]
+    },
+    {
+      "path": "chapters/04-from-a-click-to-the-last-byte/01-4-1-trace-the-request-across-boundaries.md",
+      "title": "4.1. Trace the request across boundaries",
+      "group": "4. From a click to the last byte",
+      "sha256": "dac10cb106ccf29683e4379462e865385c855564b00a71a4f0bde3f94c537aeb",
+      "bytes": 5512,
+      "sourceStart": 340211,
+      "sourceEnd": 345723,
+      "anchors": [
+        "sec-4-1"
+      ]
+    },
+    {
+      "path": "chapters/04-from-a-click-to-the-last-byte/02-4-2-separate-setup-latency-from-transfer-time.md",
+      "title": "4.2. Separate setup latency from transfer time",
+      "group": "4. From a click to the last byte",
+      "sha256": "d45d9fb26fb62b72f392a702d74e2fb3b1aaa2bb1c7b4e69848a1a0389f5a423",
+      "bytes": 3321,
+      "sourceStart": 345723,
+      "sourceEnd": 349044,
+      "anchors": [
+        "sec-4-2"
+      ]
+    },
+    {
+      "path": "chapters/04-from-a-click-to-the-last-byte/03-4-3-what-happens-when-data-arrives-late-out-of-order-or-never.md",
+      "title": "4.3. What happens when data arrives late, out of order, or never?",
+      "group": "4. From a click to the last byte",
+      "sha256": "6e1c12244d967a07dec1b80a49e194b772269c63515088c8bb9a920f5e4dbb36",
+      "bytes": 3759,
+      "sourceStart": 349044,
+      "sourceEnd": 352803,
+      "anchors": [
+        "sec-4-3"
+      ]
+    },
+    {
+      "path": "chapters/04-from-a-click-to-the-last-byte/04-4-4-what-do-10-000-connections-cost.md",
+      "title": "4.4. What do 10,000 connections cost?",
+      "group": "4. From a click to the last byte",
+      "sha256": "857068b424b5946b62216e114cd904fb7af1a62139d6a01bb55dd21a9604a83c",
+      "bytes": 3509,
+      "sourceStart": 352803,
+      "sourceEnd": 356312,
+      "anchors": [
+        "sec-4-4"
+      ]
+    },
+    {
+      "path": "chapters/04-from-a-click-to-the-last-byte/05-4-5-measure-each-phase-on-your-machine.md",
+      "title": "4.5. Measure each phase on your machine",
+      "group": "4. From a click to the last byte",
+      "sha256": "55815d44fb0157ddd125760bcd54ff4d4455bdefb4b8041d981df9aeb06101b0",
+      "bytes": 1729,
+      "sourceStart": 356312,
+      "sourceEnd": 358041,
+      "anchors": [
+        "sec-4-5"
+      ]
+    },
+    {
+      "path": "chapters/05-api-contracts-and-module-boundaries/index.md",
+      "title": "5. API contracts and module boundaries",
+      "group": "5. API contracts and module boundaries",
+      "sha256": "7b67bb9870406a6377d27e0bb8aafe5252d7cee2be942ac7430fb7e6f57000c6",
+      "bytes": 502,
+      "sourceStart": 358041,
+      "sourceEnd": 358543,
+      "anchors": [
+        "sd-5"
+      ]
+    },
+    {
+      "path": "chapters/05-api-contracts-and-module-boundaries/01-5-1-turn-behavior-into-a-testable-contract.md",
+      "title": "5.1. Turn behavior into a testable contract",
+      "group": "5. API contracts and module boundaries",
+      "sha256": "f2f76e5bbd4cbaa272288c1ac2c8c912544fb267056bb2dc71b2f12e5e6d8d14",
+      "bytes": 6596,
+      "sourceStart": 358543,
+      "sourceEnd": 365139,
+      "anchors": [
+        "sec-5-1"
+      ]
+    },
+    {
+      "path": "chapters/05-api-contracts-and-module-boundaries/02-5-2-pagination-while-records-change.md",
+      "title": "5.2. Pagination while records change",
+      "group": "5. API contracts and module boundaries",
+      "sha256": "f6ae766d9b187196f5a3d4c4bb794a18bc6a8253e08580ca489618825f64078a",
+      "bytes": 1497,
+      "sourceStart": 365139,
+      "sourceEnd": 366636,
+      "anchors": [
+        "sec-5-2"
+      ]
+    },
+    {
+      "path": "chapters/05-api-contracts-and-module-boundaries/03-5-3-choose-an-interface-and-keep-clients-working.md",
+      "title": "5.3. Choose an interface and keep clients working",
+      "group": "5. API contracts and module boundaries",
+      "sha256": "5d2efb2d5397301ecd3da81d6f327b0379f6c2fc9f5935b9767f4fdcbd9b4b00",
+      "bytes": 3238,
+      "sourceStart": 366636,
+      "sourceEnd": 369874,
+      "anchors": [
+        "sec-5-3"
+      ]
+    },
+    {
+      "path": "chapters/05-api-contracts-and-module-boundaries/04-5-4-choose-deployment-boundaries-by-examining-what-changes-together.md",
+      "title": "5.4. Choose deployment boundaries by examining what changes together",
+      "group": "5. API contracts and module boundaries",
+      "sha256": "06a31228be9d7f92ff18d58d7cc893a7aaea8584acccf8cd260875655acc6ba6",
+      "bytes": 2323,
+      "sourceStart": 369874,
+      "sourceEnd": 372197,
+      "anchors": [
+        "sec-5-4"
+      ]
+    },
+    {
+      "path": "chapters/06-load-balancing-routing-and-live-deployments/index.md",
+      "title": "6. Load balancing, routing, and live deployments",
+      "group": "6. Load balancing, routing, and live deployments",
+      "sha256": "c53aa9ccb73f5d7985c09f0e8f8f6182b894b69830b916945c12ccd286893b43",
+      "bytes": 719,
+      "sourceStart": 372197,
+      "sourceEnd": 372916,
+      "anchors": [
+        "sd-6"
+      ]
+    },
+    {
+      "path": "chapters/06-load-balancing-routing-and-live-deployments/01-6-1-which-tier-needs-more-capacity.md",
+      "title": "6.1. Which tier needs more capacity?",
+      "group": "6. Load balancing, routing, and live deployments",
+      "sha256": "4426572fb60e1f842c970da1a5915efe21a153faab840bad62e3c56e095e5812",
+      "bytes": 2736,
+      "sourceStart": 372916,
+      "sourceEnd": 375652,
+      "anchors": [
+        "sec-6-1"
+      ]
+    },
+    {
+      "path": "chapters/06-load-balancing-routing-and-live-deployments/02-6-2-what-does-a-load-balancer-assign.md",
+      "title": "6.2. What does a load balancer assign?",
+      "group": "6. Load balancing, routing, and live deployments",
+      "sha256": "cdcbfee107dd06ce97ffb3558d4d7fbfbe67855358f5cdb4bb9f87287196dee4",
+      "bytes": 3530,
+      "sourceStart": 375652,
+      "sourceEnd": 379182,
+      "anchors": [
+        "sec-6-2"
+      ]
+    },
+    {
+      "path": "chapters/06-load-balancing-routing-and-live-deployments/03-6-3-sessions-proxy-configuration-and-health-checks.md",
+      "title": "6.3. Sessions, proxy configuration, and health checks",
+      "group": "6. Load balancing, routing, and live deployments",
+      "sha256": "f4e9a675dc529b79b06e09509bada836b7d64c6640266dde876a4ddfaed817f5",
+      "bytes": 4545,
+      "sourceStart": 379182,
+      "sourceEnd": 383727,
+      "anchors": [
+        "sec-6-3"
+      ]
+    },
+    {
+      "path": "chapters/06-load-balancing-routing-and-live-deployments/04-6-4-verify-failover-and-deploy-under-load.md",
+      "title": "6.4. Verify failover and deploy under load",
+      "group": "6. Load balancing, routing, and live deployments",
+      "sha256": "e11a8e62d2ea133a478a15ca390d7761dbf96b409ab6a29a892392a7c251ff03",
+      "bytes": 4603,
+      "sourceStart": 383727,
+      "sourceEnd": 388330,
+      "anchors": [
+        "sec-6-4"
+      ]
+    },
+    {
+      "path": "chapters/06-load-balancing-routing-and-live-deployments/05-6-5-lab-on-traffic-distribution-and-failover.md",
+      "title": "6.5. Lab on traffic distribution and failover",
+      "group": "6. Load balancing, routing, and live deployments",
+      "sha256": "ed573e8ca233756be555e20ba1069f56cb5d72eaa13fe69c87b7f47688d55a61",
+      "bytes": 2243,
+      "sourceStart": 388330,
+      "sourceEnd": 390573,
+      "anchors": [
+        "sec-6-5"
+      ]
+    },
+    {
+      "path": "chapters/07-from-query-performance-to-transaction-correctness/index.md",
+      "title": "7. From query performance to transaction correctness",
+      "group": "7. From query performance to transaction correctness",
+      "sha256": "bb3e00ae2afa4ed6ca227dfccbeea794ce6507cee5706d395ec397cbed1ba853",
+      "bytes": 658,
+      "sourceStart": 390573,
+      "sourceEnd": 391231,
+      "anchors": [
+        "sd-7"
+      ]
+    },
+    {
+      "path": "chapters/07-from-query-performance-to-transaction-correctness/01-7-1-describe-access-patterns-before-drawing-tables.md",
+      "title": "7.1. Describe access patterns before drawing tables",
+      "group": "7. From query performance to transaction correctness",
+      "sha256": "c19d829d001dd33feb82c96463b0e85dead1ad2050cf9625bacefa95643ddaca",
+      "bytes": 7083,
+      "sourceStart": 391231,
+      "sourceEnd": 398314,
+      "anchors": [
+        "sec-7-1"
+      ]
+    },
+    {
+      "path": "chapters/07-from-query-performance-to-transaction-correctness/02-7-2-why-indexes-speed-up-reads-and-cost-extra-writes.md",
+      "title": "7.2. Why indexes speed up reads and cost extra writes",
+      "group": "7. From query performance to transaction correctness",
+      "sha256": "60e92590e364d48cd137a139bced94acbfb8959cf2c2c8e49415f02add3ad504",
+      "bytes": 2756,
+      "sourceStart": 398314,
+      "sourceEnd": 401070,
+      "anchors": [
+        "sec-7-2"
+      ]
+    },
+    {
+      "path": "chapters/07-from-query-performance-to-transaction-correctness/03-7-3-lab-on-query-plans-and-ordered-pagination.md",
+      "title": "7.3. Lab on query plans and ordered pagination",
+      "group": "7. From query performance to transaction correctness",
+      "sha256": "36357887a710623bbeef522ed7870406155d5afb6f60d499631a8c3879457b1e",
+      "bytes": 4091,
+      "sourceStart": 401070,
+      "sourceEnd": 405161,
+      "anchors": [
+        "sec-7-3"
+      ]
+    },
+    {
+      "path": "chapters/07-from-query-performance-to-transaction-correctness/04-7-4-transactions-isolation-and-the-last-seat.md",
+      "title": "7.4. Transactions, isolation, and the last seat",
+      "group": "7. From query performance to transaction correctness",
+      "sha256": "e3d0f42b676633ed4c1818ce91264af4804e561f7e19c59548c13f1529ad2f62",
+      "bytes": 5430,
+      "sourceStart": 405161,
+      "sourceEnd": 410591,
+      "anchors": [
+        "sec-7-4"
+      ]
+    },
+    {
+      "path": "chapters/07-from-query-performance-to-transaction-correctness/05-7-5-lab-on-retrying-a-seat-reservation.md",
+      "title": "7.5. Lab on retrying a seat reservation",
+      "group": "7. From query performance to transaction correctness",
+      "sha256": "27e095c35250fdebadd0aa5728da17b34e916dd4d6b75e3965b0d6d88bd0480d",
+      "bytes": 4735,
+      "sourceStart": 410591,
+      "sourceEnd": 415326,
+      "anchors": [
+        "sec-7-5"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/index.md",
+      "title": "8. Replication, consistency, and consensus",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "ba67348319f3286b9aadd01281dcba88a4bd1403b008f68cfecaf4e323a4841e",
+      "bytes": 698,
+      "sourceStart": 415326,
+      "sourceEnd": 416024,
+      "anchors": [
+        "sd-8"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/01-8-1-where-does-a-write-go-after-commit.md",
+      "title": "8.1. Where does a write go after COMMIT?",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "f9ae65eaa2dbf6dc72fc8144cabb5aa2fb7624132b5c890c440852515f768e43",
+      "bytes": 2443,
+      "sourceStart": 416024,
+      "sourceEnd": 418467,
+      "anchors": [
+        "sec-8-1"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/02-8-2-measure-replication-lag-at-each-stage.md",
+      "title": "8.2. Measure replication lag at each stage",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "3bedaea696f0b496381d0f3114c3aa418a3d4e76a6db8247f3dcd590c8562c14",
+      "bytes": 3801,
+      "sourceStart": 418467,
+      "sourceEnd": 422268,
+      "anchors": [
+        "sec-8-2"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/03-8-3-choose-a-consistency-guarantee-for-each-operation.md",
+      "title": "8.3. Choose a consistency guarantee for each operation",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "fabe880889adf1b42c59e4ccfd6e631a70abc3f916a2db703f1c7de543e0e040",
+      "bytes": 3921,
+      "sourceStart": 422268,
+      "sourceEnd": 426189,
+      "anchors": [
+        "sec-8-3"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/04-8-4-explain-cap-with-one-read.md",
+      "title": "8.4. Explain CAP with one read",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "9457168ee45892f9072eef98393c805067210f7f0499ed7029c93c220bf995de",
+      "bytes": 1515,
+      "sourceStart": 426189,
+      "sourceEnd": 427704,
+      "anchors": [
+        "sec-8-4"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/05-8-5-what-can-a-quorum-prove.md",
+      "title": "8.5. What can a quorum prove?",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "4b597a9dba3c9bcca6302095926fee5261ccf1343c5572ea986f37574bb7df4f",
+      "bytes": 1725,
+      "sourceStart": 427704,
+      "sourceEnd": 429429,
+      "anchors": [
+        "sec-8-5"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/06-8-6-consensus-leader-loss-and-write-authority.md",
+      "title": "8.6. Consensus, leader loss, and write authority",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "325d0f48fc9c5928f459baa39a0d35e1651074e86315134391e6edf25909216c",
+      "bytes": 2817,
+      "sourceStart": 429429,
+      "sourceEnd": 432246,
+      "anchors": [
+        "sec-8-6"
+      ]
+    },
+    {
+      "path": "chapters/08-replication-consistency-and-consensus/07-8-7-a-live-partition-a-stalled-lock-holder-and-a-safe-handoff.md",
+      "title": "8.7. A live partition, a stalled lock holder and a safe handoff",
+      "group": "8. Replication, consistency, and consensus",
+      "sha256": "b6380d6d1392611cf09113feef9aab18883cb0453d5d3d665980542612d70503",
+      "bytes": 12428,
+      "sourceStart": 432246,
+      "sourceEnd": 444674,
+      "anchors": [
+        "sec-8-7"
+      ]
+    },
+    {
+      "path": "chapters/09-partitioning-sharding-and-live-data-migration/index.md",
+      "title": "9. Partitioning, sharding, and live data migration",
+      "group": "9. Partitioning, sharding, and live data migration",
+      "sha256": "349db0112f08a0daaa65ef60f2da04748f8ac000bdf2509f8ca9715894ee88c3",
+      "bytes": 605,
+      "sourceStart": 444674,
+      "sourceEnd": 445279,
+      "anchors": [
+        "sd-9"
+      ]
+    },
+    {
+      "path": "chapters/09-partitioning-sharding-and-live-data-migration/01-9-1-three-ways-to-distribute-data.md",
+      "title": "9.1. Three ways to distribute data",
+      "group": "9. Partitioning, sharding, and live data migration",
+      "sha256": "0176a79658fa973d063401a57d9d13a8421cd28bc0f8d505cac4e7ffda7c0aa3",
+      "bytes": 1855,
+      "sourceStart": 445279,
+      "sourceEnd": 447134,
+      "anchors": [
+        "sec-9-1"
+      ]
+    },
+    {
+      "path": "chapters/09-partitioning-sharding-and-live-data-migration/02-9-2-estimate-load-by-key-before-choosing-a-shard-key.md",
+      "title": "9.2. Estimate load by key before choosing a shard key",
+      "group": "9. Partitioning, sharding, and live data migration",
+      "sha256": "da22631de97108ba65056fa3a23b028c609793ffc09e510f6166c3da2157f66d",
+      "bytes": 3417,
+      "sourceStart": 447134,
+      "sourceEnd": 450551,
+      "anchors": [
+        "sec-9-2"
+      ]
+    },
+    {
+      "path": "chapters/09-partitioning-sharding-and-live-data-migration/03-9-3-queries-and-transactions-across-shards.md",
+      "title": "9.3. Queries and transactions across shards",
+      "group": "9. Partitioning, sharding, and live data migration",
+      "sha256": "fadf6c6f8d38ff070b8970c7cd5dbb4d44dccb4cc9b0759459d510a6b9e0dcea",
+      "bytes": 3050,
+      "sourceStart": 450551,
+      "sourceEnd": 453601,
+      "anchors": [
+        "sec-9-3"
+      ]
+    },
+    {
+      "path": "chapters/09-partitioning-sharding-and-live-data-migration/04-9-4-move-one-school-to-a-new-shard.md",
+      "title": "9.4. Move one school to a new shard",
+      "group": "9. Partitioning, sharding, and live data migration",
+      "sha256": "27642fccebde6fcecf50e2d58604e54723c2c921712b7e341995d16340c96750",
+      "bytes": 4224,
+      "sourceStart": 453601,
+      "sourceEnd": 457825,
+      "anchors": [
+        "sec-9-4"
+      ]
+    },
+    {
+      "path": "chapters/10-when-can-a-cache-or-cdn-reuse-an-answer/index.md",
+      "title": "10. When can a cache or CDN reuse an answer?",
+      "group": "10. When can a cache or CDN reuse an answer?",
+      "sha256": "b8870cd89bce60630d5982ea7b6c2e38abacfbb5d303a98abf6eab394fcf4bba",
+      "bytes": 866,
+      "sourceStart": 457825,
+      "sourceEnd": 458691,
+      "anchors": [
+        "sd-10"
+      ]
+    },
+    {
+      "path": "chapters/10-when-can-a-cache-or-cdn-reuse-an-answer/01-10-1-follow-a-read-to-decide-where-to-cache.md",
+      "title": "10.1. Follow a read to decide where to cache",
+      "group": "10. When can a cache or CDN reuse an answer?",
+      "sha256": "75a52ec05a22455d4df5c5c33f157255333f1391ad2f698b840e342e73a0a359",
+      "bytes": 2351,
+      "sourceStart": 458691,
+      "sourceEnd": 461042,
+      "anchors": [
+        "sec-10-1"
+      ]
+    },
+    {
+      "path": "chapters/10-when-can-a-cache-or-cdn-reuse-an-answer/02-10-2-estimate-savings-and-test-the-worst-case.md",
+      "title": "10.2. Estimate savings and test the worst case",
+      "group": "10. When can a cache or CDN reuse an answer?",
+      "sha256": "7ca4a0ff2f0835ecf85f462bd3e60862d4ccc46117c9a39a435478dde627e508",
+      "bytes": 3033,
+      "sourceStart": 461042,
+      "sourceEnd": 464075,
+      "anchors": [
+        "sec-10-2"
+      ]
+    },
+    {
+      "path": "chapters/10-when-can-a-cache-or-cdn-reuse-an-answer/03-10-3-writes-expiration-and-stale-refills.md",
+      "title": "10.3. Writes, expiration and stale refills",
+      "group": "10. When can a cache or CDN reuse an answer?",
+      "sha256": "4884840d390f1e143360849f716a66f1e37d82ff051cc8804e7cc647534cfe5e",
+      "bytes": 3005,
+      "sourceStart": 464075,
+      "sourceEnd": 467080,
+      "anchors": [
+        "sec-10-3"
+      ]
+    },
+    {
+      "path": "chapters/10-when-can-a-cache-or-cdn-reuse-an-answer/04-10-4-memory-access-patterns-and-overload.md",
+      "title": "10.4. Memory, access patterns and overload",
+      "group": "10. When can a cache or CDN reuse an answer?",
+      "sha256": "11c5346e7dc038d979df9513437926c7579277abbffbdba8ddcf2b634c7d5951",
+      "bytes": 2168,
+      "sourceStart": 467080,
+      "sourceEnd": 469248,
+      "anchors": [
+        "sec-10-4"
+      ]
+    },
+    {
+      "path": "chapters/10-when-can-a-cache-or-cdn-reuse-an-answer/05-10-5-http-caching-and-a-user-isolation-lab.md",
+      "title": "10.5. HTTP caching and a user isolation lab",
+      "group": "10. When can a cache or CDN reuse an answer?",
+      "sha256": "ecec4f315a02b94dabfa6e0d8fe7e662c844f01a701009eedfbd3cf811de1244",
+      "bytes": 4228,
+      "sourceStart": 469248,
+      "sourceEnd": 473476,
+      "anchors": [
+        "sec-10-5"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/index.md",
+      "title": "11. Queues, background jobs and safe replay",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "651828a8f98b0e5eeb58d33f39e5d03619e887c496fcf3b455c8dd1d98c75796",
+      "bytes": 1739,
+      "sourceStart": 473476,
+      "sourceEnd": 475215,
+      "anchors": [
+        "sd-11"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/01-11-1-start-with-a-jobs-table.md",
+      "title": "11.1. Start with a jobs table",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "919c4f52f658ecf089e0f6ef675d99d4cd81e32194e67a1e3f65045b8c6da502",
+      "bytes": 6369,
+      "sourceStart": 475215,
+      "sourceEnd": 481584,
+      "anchors": [
+        "sec-11-1"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/02-11-2-what-does-each-acknowledgment-prove.md",
+      "title": "11.2. What does each acknowledgment prove?",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "ddbbd8ff73e36e234985fea5fced111dd3b82442f1d87e122df159a7a8ff5dbd",
+      "bytes": 3330,
+      "sourceStart": 481584,
+      "sourceEnd": 484914,
+      "anchors": [
+        "sec-11-2"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/03-11-3-outbox-inbox-and-transaction-boundaries.md",
+      "title": "11.3. Outbox, inbox and transaction boundaries",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "895314e9cda02acc64970f976b58d1c7f206e7dda5ad2424e59313a169d539b3",
+      "bytes": 2822,
+      "sourceStart": 484914,
+      "sourceEnd": 487736,
+      "anchors": [
+        "sec-11-3"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/04-11-4-capacity-backlog-recovery-and-overload.md",
+      "title": "11.4. Capacity, backlog recovery and overload",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "8e61a5777f59ede774fc955ad3f5741e090d876cab9b1d8a4b4386a849ad5b8d",
+      "bytes": 4950,
+      "sourceStart": 487736,
+      "sourceEnd": 492686,
+      "anchors": [
+        "sec-11-4"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/05-11-5-redis-streams-rabbitmq-and-partitioned-logs.md",
+      "title": "11.5. Redis Streams, RabbitMQ and partitioned logs",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "3defe3693c5d879dc0336280b9a842048e04789adf1b063ea0f87d27b743aa82",
+      "bytes": 4475,
+      "sourceStart": 492686,
+      "sourceEnd": 497161,
+      "anchors": [
+        "sec-11-5"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/06-11-6-rabbitmq-route-work-control-delivery-recover-safely.md",
+      "title": "11.6. RabbitMQ: route work, control delivery, recover safely",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "b1e5444a096e70192a2f2a86988e4b192b46f835c399247dd0ed9c81e3146f14",
+      "bytes": 11121,
+      "sourceStart": 497161,
+      "sourceEnd": 508282,
+      "anchors": [
+        "sec-11-6"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/07-11-7-kafka-partitioned-logs-consumer-positions-and-replay.md",
+      "title": "11.7. Kafka: partitioned logs, consumer positions, and replay",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "d5dd9f721df65bb3c4de59c5e24bfc048bac9daf0d51d2ddf467e983c9e0a899",
+      "bytes": 11355,
+      "sourceStart": 508282,
+      "sourceEnd": 519637,
+      "anchors": [
+        "sec-11-7"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/08-11-8-choose-a-broker-by-the-recovery-contract.md",
+      "title": "11.8. Choose a broker by the recovery contract",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "f720b1cb3a07b738af3dd1646fa19d547359fdf61fd1d69cbd48e70d6e42a682",
+      "bytes": 9162,
+      "sourceStart": 519637,
+      "sourceEnd": 528799,
+      "anchors": [
+        "sec-11-8"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/09-11-9-lab-what-survives-an-interrupted-consumer.md",
+      "title": "11.9. Lab. What survives an interrupted consumer?",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "b3240a1b1d764d56a52a66cfadd39a2952d92c81fdd855ff9b19716d41603de1",
+      "bytes": 5108,
+      "sourceStart": 528799,
+      "sourceEnd": 533907,
+      "anchors": [
+        "sec-11-9"
+      ]
+    },
+    {
+      "path": "chapters/11-queues-background-jobs-and-safe-replay/10-11-10-lab-why-one-write-succeeds-after-leader-loss-and-another-fails.md",
+      "title": "11.10. Lab. Why one write succeeds after leader loss and another fails",
+      "group": "11. Queues, background jobs and safe replay",
+      "sha256": "1bb74836f3f30e9562cd68e0ddab6c6a86a9882b86f431440aeadc6f7fc2d3d2",
+      "bytes": 3311,
+      "sourceStart": 533907,
+      "sourceEnd": 537218,
+      "anchors": [
+        "sec-11-10"
+      ]
+    },
+    {
+      "path": "chapters/12-file-delivery-video-real-time-communication-and-search/index.md",
+      "title": "12. File delivery, video, real-time communication and search",
+      "group": "12. File delivery, video, real-time communication and search",
+      "sha256": "4e7ebaa80f182436ee139994c4282d9b9656bf0ad8c815084e98600713c0a49c",
+      "bytes": 702,
+      "sourceStart": 537218,
+      "sourceEnd": 537920,
+      "anchors": [
+        "sd-12"
+      ]
+    },
+    {
+      "path": "chapters/12-file-delivery-video-real-time-communication-and-search/01-12-1-separate-access-decisions-from-file-transfers.md",
+      "title": "12.1. Separate access decisions from file transfers",
+      "group": "12. File delivery, video, real-time communication and search",
+      "sha256": "08fa7893780b267eaf53fc992b1fd8e169b8c672ceb5529917b245f50dd439ab",
+      "bytes": 5878,
+      "sourceStart": 537920,
+      "sourceEnd": 543798,
+      "anchors": [
+        "sec-12-1"
+      ]
+    },
+    {
+      "path": "chapters/12-file-delivery-video-real-time-communication-and-search/02-12-2-estimate-video-storage-bandwidth-and-request-rates.md",
+      "title": "12.2. Estimate video storage, bandwidth and request rates",
+      "group": "12. File delivery, video, real-time communication and search",
+      "sha256": "9691bfa0b1812bda06f90a4d20ce473ef856c73a39a4cafc86b367c1d52d4954",
+      "bytes": 4210,
+      "sourceStart": 543798,
+      "sourceEnd": 548008,
+      "anchors": [
+        "sec-12-2"
+      ]
+    },
+    {
+      "path": "chapters/12-file-delivery-video-real-time-communication-and-search/03-12-3-choose-a-live-protocol-by-direction-and-recovery-needs.md",
+      "title": "12.3. Choose a live protocol by direction and recovery needs",
+      "group": "12. File delivery, video, real-time communication and search",
+      "sha256": "68068e6ee806c7e9a3ea2d102bccd95648d21c4eaa5d494c182ac14a2ae5e059",
+      "bytes": 5683,
+      "sourceStart": 548008,
+      "sourceEnd": 553691,
+      "anchors": [
+        "sec-12-3"
+      ]
+    },
+    {
+      "path": "chapters/12-file-delivery-video-real-time-communication-and-search/04-12-4-search-as-a-rebuildable-view.md",
+      "title": "12.4. Search as a rebuildable view",
+      "group": "12. File delivery, video, real-time communication and search",
+      "sha256": "be9aa15574e9cc1a621557af1562d5802de1bb7eebbb61c7d81ca878583287f8",
+      "bytes": 6445,
+      "sourceStart": 553691,
+      "sourceEnd": 560136,
+      "anchors": [
+        "sec-12-4"
+      ]
+    },
+    {
+      "path": "chapters/12-file-delivery-video-real-time-communication-and-search/05-12-5-trace-access-to-a-newly-private-video.md",
+      "title": "12.5. Trace access to a newly private video",
+      "group": "12. File delivery, video, real-time communication and search",
+      "sha256": "62bcc2c94cf8dc5ebf634c0f49dcd4e06efea49aa3b0343217c8bd86bdbb8387",
+      "bytes": 1380,
+      "sourceStart": 560136,
+      "sourceEnd": 561516,
+      "anchors": [
+        "sec-12-5"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/index.md",
+      "title": "13. Handling overload and recovering lost data",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "decf18a381df4a1841ad4f998b29c57bd77c2b3ef74f6f4a325b422e98d19b79",
+      "bytes": 1072,
+      "sourceStart": 561516,
+      "sourceEnd": 562588,
+      "anchors": [
+        "sd-13"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/01-13-1-budget-time-across-the-whole-request.md",
+      "title": "13.1. Budget time across the whole request",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "e40cd5286ad42ff85a38d194c73b508a67f20698345f716000ce3b2fd5d2b624",
+      "bytes": 2881,
+      "sourceStart": 562588,
+      "sourceEnd": 565469,
+      "anchors": [
+        "sec-13-1"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/02-13-2-how-much-traffic-do-retries-create.md",
+      "title": "13.2. How much traffic do retries create?",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "0b6289077dc2217ca6bf5f5b52920ca7421c9dd7e7375434edc4b1356a457703",
+      "bytes": 3888,
+      "sourceStart": 565469,
+      "sourceEnd": 569357,
+      "anchors": [
+        "sec-13-2"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/03-13-3-limit-rate-concurrency-and-queue-length-separately.md",
+      "title": "13.3. Limit rate, concurrency, and queue length separately",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "f610c99385737373b422d0edc19af1b94591489a1419b48ec5ffa7457840bbe2",
+      "bytes": 3526,
+      "sourceStart": 569357,
+      "sourceEnd": 572883,
+      "anchors": [
+        "sec-13-3"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/04-13-4-isolate-failures-and-choose-what-can-degrade.md",
+      "title": "13.4. Isolate failures and choose what can degrade",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "99f9b4ed580b289ce6188a2b75b89282649ff6cc9bba51bc7b2cb766495c12c7",
+      "bytes": 3386,
+      "sourceStart": 572883,
+      "sourceEnd": 576269,
+      "anchors": [
+        "sec-13-4"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/05-13-5-calculate-availability-from-dependencies.md",
+      "title": "13.5. Calculate availability from dependencies",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "c38bc00ab9e5287e03783142da8f20809209955b2259b35bb92a4a396088841f",
+      "bytes": 4921,
+      "sourceStart": 576269,
+      "sourceEnd": 581190,
+      "anchors": [
+        "sec-13-5"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/06-13-6-set-recovery-targets-and-prove-that-you-can-meet-them.md",
+      "title": "13.6. Set recovery targets and prove that you can meet them",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "904ce70fefe28fef89b48cb8f7ecf4d890aa52b449ddae838f3bcf6ff375fec9",
+      "bytes": 9254,
+      "sourceStart": 581190,
+      "sourceEnd": 590444,
+      "anchors": [
+        "sec-13-6"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/07-13-7-transfer-write-authority-and-test-failover.md",
+      "title": "13.7. Transfer write authority and test failover",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "7926c7fac5b1822b8fdb07e031619acaca59b60bc73e2280c6df72f46508cc22",
+      "bytes": 2458,
+      "sourceStart": 590444,
+      "sourceEnd": 592902,
+      "anchors": [
+        "sec-13-7"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/08-13-8-trace-a-cascade-and-decide-when-to-open-a-circuit.md",
+      "title": "13.8. Trace a cascade and decide when to open a circuit",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "ccaf099b5ddc6146fe4fa4d5ddcc4bff1d195b7824f69f538d1c56b136f6dabc",
+      "bytes": 14224,
+      "sourceStart": 592902,
+      "sourceEnd": 607126,
+      "anchors": [
+        "sec-13-8"
+      ]
+    },
+    {
+      "path": "chapters/13-handling-overload-and-recovering-lost-data/09-13-9-decide-repair-and-verify-after-a-data-incident.md",
+      "title": "13.9. Decide, repair, and verify after a data incident",
+      "group": "13. Handling overload and recovering lost data",
+      "sha256": "0195720768a79253b847c12ee3af93653fa65ae196893aa04284781958833840",
+      "bytes": 21261,
+      "sourceStart": 607126,
+      "sourceEnd": 628387,
+      "anchors": [
+        "sec-13-9"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/index.md",
+      "title": "14. Protecting data and releasing changes on a live system",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "da543178132b729700c944ed290a96d72f62c431817f6b1ac94e9c2215320830",
+      "bytes": 625,
+      "sourceStart": 628387,
+      "sourceEnd": 629012,
+      "anchors": [
+        "sd-14"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/01-14-1-model-threats-to-a-restricted-exam-download.md",
+      "title": "14.1. Model threats to a restricted exam download",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "e983f0d69aa9f7f2b92d598e664ae3f150adb970f0494a72d879d16c3b4ce291",
+      "bytes": 7002,
+      "sourceStart": 629012,
+      "sourceEnd": 636014,
+      "anchors": [
+        "sec-14-1"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/02-14-2-protect-data-throughout-its-lifetime.md",
+      "title": "14.2. Protect data throughout its lifetime",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "e507cc9e6fbf117ad2912e8ec99d1b4d8f49ce72036965e1b561518d7c1c43ca",
+      "bytes": 6754,
+      "sourceStart": 636014,
+      "sourceEnd": 642768,
+      "anchors": [
+        "sec-14-2"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/03-14-3-release-safely-while-versions-coexist.md",
+      "title": "14.3. Release safely while versions coexist",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "f8ce50e62c2074a4ddf3e30727f94b69dc69bd1a20ac606056bcb70ee0471de7",
+      "bytes": 3596,
+      "sourceStart": 642768,
+      "sourceEnd": 646364,
+      "anchors": [
+        "sec-14-3"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/04-14-4-estimate-how-many-requests-a-canary-can-affect.md",
+      "title": "14.4. Estimate how many requests a canary can affect",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "0b10141e60d4740ce1892e3049ef5fd40ffb92eeb2b0ec4ca0179db5d96872e1",
+      "bytes": 2969,
+      "sourceStart": 646364,
+      "sourceEnd": 649333,
+      "anchors": [
+        "sec-14-4"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/05-14-5-respond-to-incidents-and-test-the-recovery.md",
+      "title": "14.5. Respond to incidents and test the recovery",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "a2fd7dbfc7a46b62d8944f9f3d8d66daf945c674cbc953706a8a68a864a44f80",
+      "bytes": 3714,
+      "sourceStart": 649333,
+      "sourceEnd": 653047,
+      "anchors": [
+        "sec-14-5"
+      ]
+    },
+    {
+      "path": "chapters/14-protecting-data-and-releasing-changes-on-a-live-system/06-14-6-revoke-access-across-regions-and-devices.md",
+      "title": "14.6. Revoke access across regions and devices",
+      "group": "14. Protecting data and releasing changes on a live system",
+      "sha256": "94eac3666f1b76f98456e0075bd822f28f4ae737bfee07b247d0ed3e64723e37",
+      "bytes": 13606,
+      "sourceStart": 653047,
+      "sourceEnd": 666653,
+      "anchors": [
+        "sec-14-6"
+      ]
+    },
+    {
+      "path": "chapters/15-trace-a-request-from-the-browser-to-the-database/index.md",
+      "title": "15. Trace a request from the browser to the database",
+      "group": "15. Trace a request from the browser to the database",
+      "sha256": "0d940b6f998b9ac1d23710846e06cf88d039b0d0da884ac552096ea8178fda16",
+      "bytes": 1129,
+      "sourceStart": 666653,
+      "sourceEnd": 667782,
+      "anchors": [
+        "sd-15"
+      ]
+    },
+    {
+      "path": "chapters/15-trace-a-request-from-the-browser-to-the-database/01-15-1-where-to-measure-and-what-to-count.md",
+      "title": "15.1. Where to measure and what to count",
+      "group": "15. Trace a request from the browser to the database",
+      "sha256": "39ab64732aa0717da2429fc3273e64c46470fcbb6cf7b37aabd254d9548039c7",
+      "bytes": 2934,
+      "sourceStart": 667782,
+      "sourceEnd": 670716,
+      "anchors": [
+        "sec-15-1"
+      ]
+    },
+    {
+      "path": "chapters/15-trace-a-request-from-the-browser-to-the-database/02-15-2-choosing-a-signal.md",
+      "title": "15.2. Choosing a signal",
+      "group": "15. Trace a request from the browser to the database",
+      "sha256": "ff27a9f158f336fa398be62fdcf780e329bed55074edb40c5df18a40c8c9834a",
+      "bytes": 3913,
+      "sourceStart": 670716,
+      "sourceEnd": 674629,
+      "anchors": [
+        "sec-15-2"
+      ]
+    },
+    {
+      "path": "chapters/15-trace-a-request-from-the-browser-to-the-database/03-15-3-where-opentelemetry-fits.md",
+      "title": "15.3. Where OpenTelemetry fits",
+      "group": "15. Trace a request from the browser to the database",
+      "sha256": "fe452c977736e7a3c584749dee36333450221802f7fd0532bee7e6c2e64ef6c2",
+      "bytes": 6233,
+      "sourceStart": 674629,
+      "sourceEnd": 680862,
+      "anchors": [
+        "sec-15-3"
+      ]
+    },
+    {
+      "path": "chapters/15-trace-a-request-from-the-browser-to-the-database/04-15-4-capturing-a-trace-on-one-machine.md",
+      "title": "15.4. Capturing a trace on one machine",
+      "group": "15. Trace a request from the browser to the database",
+      "sha256": "9664ed3fde2409cb08b2716472151d4027f0f5e24e345738021b3db07c686364",
+      "bytes": 2435,
+      "sourceStart": 680862,
+      "sourceEnd": 683297,
+      "anchors": [
+        "sec-15-4"
+      ]
+    },
+    {
+      "path": "chapters/15-trace-a-request-from-the-browser-to-the-database/05-15-5-will-sampling-preserve-the-evidence.md",
+      "title": "15.5. Will sampling preserve the evidence?",
+      "group": "15. Trace a request from the browser to the database",
+      "sha256": "04bcad58cb295228280831fb7ebef82ef0fd20a6cde45d034adc3d13e3c5c79a",
+      "bytes": 2570,
+      "sourceStart": 683297,
+      "sourceEnd": 685867,
+      "anchors": [
+        "sec-15-5"
+      ]
+    },
+    {
+      "path": "chapters/16-write-promql-queries-and-check-your-dashboards/index.md",
+      "title": "16. Write PromQL queries and check your dashboards",
+      "group": "16. Write PromQL queries and check your dashboards",
+      "sha256": "fa2929ad516da81ae1eaa61167016c9e03b4f4d88f5814d8a9f9cb278dd40a0c",
+      "bytes": 687,
+      "sourceStart": 685867,
+      "sourceEnd": 686554,
+      "anchors": [
+        "sd-16"
+      ]
+    },
+    {
+      "path": "chapters/16-write-promql-queries-and-check-your-dashboards/01-16-1-the-metric-contract.md",
+      "title": "16.1. The metric contract",
+      "group": "16. Write PromQL queries and check your dashboards",
+      "sha256": "645dc1dfb3544b57c1e53f70299f2d59601bf7471b54f343a080e7465292ff08",
+      "bytes": 4771,
+      "sourceStart": 686554,
+      "sourceEnd": 691325,
+      "anchors": [
+        "sec-16-1"
+      ]
+    },
+    {
+      "path": "chapters/16-write-promql-queries-and-check-your-dashboards/02-16-2-reading-a-promql-expression.md",
+      "title": "16.2. Reading a PromQL expression",
+      "group": "16. Write PromQL queries and check your dashboards",
+      "sha256": "f0177164780f2b75e4007385b84567e9619198a63a4bbbec110fbc3ffd89be73",
+      "bytes": 5447,
+      "sourceStart": 691325,
+      "sourceEnd": 696772,
+      "anchors": [
+        "sec-16-2"
+      ]
+    },
+    {
+      "path": "chapters/16-write-promql-queries-and-check-your-dashboards/03-16-3-reproducing-quantile-error-with-fixed-data.md",
+      "title": "16.3. Reproducing quantile error with fixed data",
+      "group": "16. Write PromQL queries and check your dashboards",
+      "sha256": "e0ac70aee28159d2b858cdb0a1d83d6a578cd315b6b3669fb1ab7dbda3f7fa54",
+      "bytes": 1583,
+      "sourceStart": 696772,
+      "sourceEnd": 698355,
+      "anchors": [
+        "sec-16-3"
+      ]
+    },
+    {
+      "path": "chapters/16-write-promql-queries-and-check-your-dashboards/04-16-4-detecting-resets-and-missing-series.md",
+      "title": "16.4. Detecting resets and missing series",
+      "group": "16. Write PromQL queries and check your dashboards",
+      "sha256": "c6985d645cee98049b6c14df686559053c9e44c0ef9723aa95c4731aa549de4a",
+      "bytes": 2128,
+      "sourceStart": 698355,
+      "sourceEnd": 700483,
+      "anchors": [
+        "sec-16-4"
+      ]
+    },
+    {
+      "path": "chapters/17-grafana-incident-diagnosis-and-the-cost-of-telemetry/index.md",
+      "title": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "group": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "sha256": "1abbd40c77069dc17a64d893be3bbe7f4a942849a488a598e84436da89bc836d",
+      "bytes": 594,
+      "sourceStart": 700483,
+      "sourceEnd": 701077,
+      "anchors": [
+        "sd-17"
+      ]
+    },
+    {
+      "path": "chapters/17-grafana-incident-diagnosis-and-the-cost-of-telemetry/01-17-1-a-dashboard-for-tu-e.md",
+      "title": "17.1. A dashboard for TủĐề",
+      "group": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "sha256": "35ccdee7f85a70413f657265435999b08ecdbe4afec90100363539e1763e731a",
+      "bytes": 3667,
+      "sourceStart": 701077,
+      "sourceEnd": 704744,
+      "anchors": [
+        "sec-17-1"
+      ]
+    },
+    {
+      "path": "chapters/17-grafana-incident-diagnosis-and-the-cost-of-telemetry/02-17-2-choosing-denominators-for-infrastructure-metrics.md",
+      "title": "17.2. Choosing denominators for infrastructure metrics",
+      "group": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "sha256": "9fde06721efbbc440ee35f2fea8698375481763275e3fb973062ea3044d42702",
+      "bytes": 6522,
+      "sourceStart": 704744,
+      "sourceEnd": 711266,
+      "anchors": [
+        "sec-17-2"
+      ]
+    },
+    {
+      "path": "chapters/17-grafana-incident-diagnosis-and-the-cost-of-telemetry/03-17-3-estimating-telemetry-costs-and-monitoring-collection.md",
+      "title": "17.3. Estimating telemetry costs and monitoring collection",
+      "group": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "sha256": "e58c5c3fd703ce2f0df9511effc4a2543375ed82dc317cdb3150572627d8f5fc",
+      "bytes": 4440,
+      "sourceStart": 711266,
+      "sourceEnd": 715706,
+      "anchors": [
+        "sec-17-3"
+      ]
+    },
+    {
+      "path": "chapters/17-grafana-incident-diagnosis-and-the-cost-of-telemetry/04-17-4-what-would-rule-out-your-diagnosis.md",
+      "title": "17.4. What would rule out your diagnosis?",
+      "group": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "sha256": "b7eb3762f34611f2bf72afeb40c3624b510291f27e654856eb40ab93a8f2d361",
+      "bytes": 2131,
+      "sourceStart": 715706,
+      "sourceEnd": 717837,
+      "anchors": [
+        "sec-17-4"
+      ]
+    },
+    {
+      "path": "chapters/17-grafana-incident-diagnosis-and-the-cost-of-telemetry/05-17-5-three-tests-for-the-same-symptom.md",
+      "title": "17.5. Three tests for the same symptom",
+      "group": "17. Grafana, incident diagnosis and the cost of telemetry",
+      "sha256": "c6420ecc2642e07799fcb33822ab839eaa3c3bbc7ae31e649b7bb864d366c2c5",
+      "bytes": 1600,
+      "sourceStart": 717837,
+      "sourceEnd": 719437,
+      "anchors": [
+        "sec-17-5"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/index.md",
+      "title": "18. Service objectives and on-call decisions",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "282b4e3678d1ecccbdad46541b332a12e130cb07f1eeec7179099c20ae033ec1",
+      "bytes": 328,
+      "sourceStart": 719437,
+      "sourceEnd": 719765,
+      "anchors": [
+        "sd-18"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/01-18-1-specify-a-service-indicator-as-a-test.md",
+      "title": "18.1. Specify a service indicator as a test",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "04f9547e44f0042e663f956cf178cae86ab6c48682fb509cbe58b43d0189427e",
+      "bytes": 4051,
+      "sourceStart": 719765,
+      "sourceEnd": 723816,
+      "anchors": [
+        "sec-18-1"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/02-18-2-what-the-denominator-means.md",
+      "title": "18.2. What the denominator means",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "602ec944d77aa9c82649a46eee707d33d45914cccdf5706d5a8b9eaf9b6e2621",
+      "bytes": 2694,
+      "sourceStart": 723816,
+      "sourceEnd": 726510,
+      "anchors": [
+        "sec-18-2"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/03-18-3-deriving-burn-rate-thresholds.md",
+      "title": "18.3. Deriving burn rate thresholds",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "f49216359ec38162038d4e037ab5651c348e00492e4e233fb123d87ad59dbaf8",
+      "bytes": 4608,
+      "sourceStart": 726510,
+      "sourceEnd": 731118,
+      "anchors": [
+        "sec-18-3"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/04-18-4-writing-and-testing-a-prometheus-rule.md",
+      "title": "18.4. Writing and testing a Prometheus rule",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "175d8715aa0f5b03a580434126be8f0a628bdb2d89852b539ddc7e6bfee4bb0e",
+      "bytes": 4441,
+      "sourceStart": 731118,
+      "sourceEnd": 735559,
+      "anchors": [
+        "sec-18-4"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/05-18-5-alert-quality-and-incident-response.md",
+      "title": "18.5. Alert quality and incident response",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "662c0798cfb5a59118008158f5dc1019b43e93107111fc26a6241e0f1c3a0b91",
+      "bytes": 3273,
+      "sourceStart": 735559,
+      "sourceEnd": 738832,
+      "anchors": [
+        "sec-18-5"
+      ]
+    },
+    {
+      "path": "chapters/18-service-objectives-and-on-call-decisions/06-18-6-a-service-with-very-few-transactions.md",
+      "title": "18.6. A service with very few transactions",
+      "group": "18. Service objectives and on-call decisions",
+      "sha256": "7e92b6b06ed9a034655bef166528f0a8c43ea3367503d77355bd17704ec52675",
+      "bytes": 1103,
+      "sourceStart": 738832,
+      "sourceEnd": 739935,
+      "anchors": [
+        "sec-18-6"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/index.md",
+      "title": "19. Testing correctness under concurrency and partial failure",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "86e45fc3165e004a40cd272cb629b7f41faeea648a36e4717d748a860b5212e6",
+      "bytes": 853,
+      "sourceStart": 739935,
+      "sourceEnd": 740788,
+      "anchors": [
+        "sd-19"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/01-19-1-define-correctness-before-writing-the-test.md",
+      "title": "19.1. Define correctness before writing the test",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "98c283cdaa9bf5e574203951639972840c38cb1a555756bea177e08b57e0024c",
+      "bytes": 2032,
+      "sourceStart": 740788,
+      "sourceEnd": 742820,
+      "anchors": [
+        "sec-19-1"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/02-19-2-match-the-test-to-the-failure.md",
+      "title": "19.2. Match the test to the failure",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "5b5330821f1522a3cb1b3b85eb37988e91332a82baf82b308ae892741f17987b",
+      "bytes": 2092,
+      "sourceStart": 742820,
+      "sourceEnd": 744912,
+      "anchors": [
+        "sec-19-2"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/03-19-3-reproduce-a-race-on-demand.md",
+      "title": "19.3. Reproduce a race on demand",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "a3481d8ca409dd0ef5a59d538a53e8e0d1c7970ab7a76e4cc541b0b7e1afde83",
+      "bytes": 2988,
+      "sourceStart": 744912,
+      "sourceEnd": 747900,
+      "anchors": [
+        "sec-19-3"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/04-19-4-where-to-interrupt-an-operation.md",
+      "title": "19.4. Where to interrupt an operation",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "f1b55813e94675739bbc4d88ed7d65f4d01d0ed9a0b25ce81b4bed5d1c7539ed",
+      "bytes": 1398,
+      "sourceStart": 747900,
+      "sourceEnd": 749298,
+      "anchors": [
+        "sec-19-4"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/05-19-5-derive-cases-from-the-contract.md",
+      "title": "19.5. Derive cases from the contract",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "07ef070228a40b670257fe90406fa8b04281d8a6eb4707c09dff44d6e14626e8",
+      "bytes": 3729,
+      "sourceStart": 749298,
+      "sourceEnd": 753027,
+      "anchors": [
+        "sec-19-5"
+      ]
+    },
+    {
+      "path": "chapters/19-testing-correctness-under-concurrency-and-partial-failure/06-19-6-diagnose-flaky-tests-and-interpret-coverage.md",
+      "title": "19.6. Diagnose flaky tests and interpret coverage",
+      "group": "19. Testing correctness under concurrency and partial failure",
+      "sha256": "91136ae1955998b5e48a8bf5d8f11e2ca5af2b34011f1837a4328aa4895efc5a",
+      "bytes": 1233,
+      "sourceStart": 753027,
+      "sourceEnd": 754260,
+      "anchors": [
+        "sec-19-6"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/index.md",
+      "title": "20. Design a benchmark and interpret the results",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "bbeae33718ed6cff29a08f45fbf8b8d4363f113e527b47c7959b1d55de932bc3",
+      "bytes": 780,
+      "sourceStart": 754260,
+      "sourceEnd": 755040,
+      "anchors": [
+        "sd-20"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/01-20-1-choose-the-measure-and-its-denominator.md",
+      "title": "20.1. Choose the measure and its denominator",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "81d549248cc0142023ddf88946b6c43ae3811ea0138c754f57f09fe563843b69",
+      "bytes": 2026,
+      "sourceStart": 755040,
+      "sourceEnd": 757066,
+      "anchors": [
+        "sec-20-1"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/02-20-2-match-arrivals-to-user-behavior.md",
+      "title": "20.2. Match arrivals to user behavior",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "90626474cf671ab96362a560671507c634f3b53d63c5a27159df9edbc4960bd1",
+      "bytes": 1802,
+      "sourceStart": 757066,
+      "sourceEnd": 758868,
+      "anchors": [
+        "sec-20-2"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/03-20-3-design-workloads-that-isolate-causes.md",
+      "title": "20.3. Design workloads that isolate causes",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "6ef8ed2f201eeb7e1b3c8d4c2bda6d26c1de10a2466156d3ebfbc1ef46b860d7",
+      "bytes": 5090,
+      "sourceStart": 758868,
+      "sourceEnd": 763958,
+      "anchors": [
+        "sec-20-3"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/04-20-4-percentiles-and-uncertainty.md",
+      "title": "20.4. Percentiles and uncertainty",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "3c3090cf8b0617df46c647b78f014b4e1ab15cac110d7846b4e69095bef9451d",
+      "bytes": 8235,
+      "sourceStart": 763958,
+      "sourceEnd": 772193,
+      "anchors": [
+        "sec-20-4"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/05-20-5-use-the-results-to-size-and-price-capacity.md",
+      "title": "20.5. Use the results to size and price capacity",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "c499ef6f2efc4815368d0bb94a9ef9ce5d044a6af32ac3be32aa545ea2bba9a5",
+      "bytes": 1355,
+      "sourceStart": 772193,
+      "sourceEnd": 773548,
+      "anchors": [
+        "sec-20-5"
+      ]
+    },
+    {
+      "path": "chapters/20-design-a-benchmark-and-interpret-the-results/06-20-6-profile-change-one-cause-and-retest.md",
+      "title": "20.6. Profile, change one cause, and retest",
+      "group": "20. Design a benchmark and interpret the results",
+      "sha256": "b44d3614c3a1ce39ead144a5415adedc31288630574095f975f2e3b5d151bbca",
+      "bytes": 14682,
+      "sourceStart": 773548,
+      "sourceEnd": 788230,
+      "anchors": [
+        "sec-20-6"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/index.md",
+      "title": "21. Using load tests to make a release decision",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "b4cfa0f17501c63b0ee71d6615b85fa48d5c248b83d771ddbf6eec50290faff8",
+      "bytes": 468,
+      "sourceStart": 788230,
+      "sourceEnd": 788698,
+      "anchors": [
+        "sd-21"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/01-21-1-run-a-local-experiment.md",
+      "title": "21.1. Run a local experiment",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "34f659d69ea503bdba704da3671019766c73e35f95c7edb38551ce918492a92e",
+      "bytes": 5481,
+      "sourceStart": 788698,
+      "sourceEnd": 794179,
+      "anchors": [
+        "sec-21-1"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/02-21-2-interpret-a-measured-run.md",
+      "title": "21.2. Interpret a measured run",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "b50c346c6f7439fb174605a5313115cc87ff6e2fb449abca85e3595afcfaa276",
+      "bytes": 5123,
+      "sourceStart": 794179,
+      "sourceEnd": 799302,
+      "anchors": [
+        "sec-21-2"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/03-21-3-adapt-the-test-to-tu-e.md",
+      "title": "21.3. Adapt the test to TủĐề",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "913b028dba8cbf4361d828d799d173a33c003206506cd43c6419c46fb64cef9a",
+      "bytes": 2622,
+      "sourceStart": 799302,
+      "sourceEnd": 801924,
+      "anchors": [
+        "sec-21-3"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/04-21-4-test-failures-with-explicit-stop-conditions.md",
+      "title": "21.4. Test failures with explicit stop conditions",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "b6399646e7df7608d2a740b389983b37eac10c11717d2aa4da5d8f86623c6062",
+      "bytes": 2627,
+      "sourceStart": 801924,
+      "sourceEnd": 804551,
+      "anchors": [
+        "sec-21-4"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/05-21-5-release-exercise-and-report-template.md",
+      "title": "21.5. Release exercise and report template",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "40bbfa76969897a816e96ed2663fc5b88a63c22f0001b854384e1d5711688057",
+      "bytes": 1761,
+      "sourceStart": 804551,
+      "sourceEnd": 806312,
+      "anchors": [
+        "sec-21-5"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/06-21-6-connect-the-experiment-to-prometheus-and-grafana.md",
+      "title": "21.6. Connect the experiment to Prometheus and Grafana",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "a2b964f076366027fbf0adb5d06b7356256ddbd38d3933f4311f1db796820232",
+      "bytes": 4814,
+      "sourceStart": 806312,
+      "sourceEnd": 811126,
+      "anchors": [
+        "sec-21-6"
+      ]
+    },
+    {
+      "path": "chapters/21-using-load-tests-to-make-a-release-decision/07-21-7-detect-a-probe-that-has-stopped-measuring.md",
+      "title": "21.7. Detect a probe that has stopped measuring",
+      "group": "21. Using load tests to make a release decision",
+      "sha256": "9b203f9312d997eb913883ac9ed851884dff324742b455384f20faf857b2861d",
+      "bytes": 2781,
+      "sourceStart": 811126,
+      "sourceEnd": 813907,
+      "anchors": [
+        "sec-21-7"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/index.md",
+      "title": "22. Choose a design under cost and regional constraints",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "820fad6475dfc185069be211f9285bbd8215ebfd3a39ecee6c664cc0b698bb20",
+      "bytes": 383,
+      "sourceStart": 813907,
+      "sourceEnd": 814290,
+      "anchors": [
+        "sd-22"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/01-22-1-what-does-a-successful-operation-cost.md",
+      "title": "22.1. What does a successful operation cost?",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "5bbda2ec0f5d5c6d34812ad0faf95316b6fc893ccfef9da0dd09b3458e08a368",
+      "bytes": 1752,
+      "sourceStart": 814290,
+      "sourceEnd": 816042,
+      "anchors": [
+        "sec-22-1"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/02-22-2-where-would-you-put-a-second-vps.md",
+      "title": "22.2. Where would you put a second VPS?",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "bd9bc3b9057efa4d81700fa7f708455409f5e39724f4258e6835778b30749549",
+      "bytes": 1925,
+      "sourceStart": 816042,
+      "sourceEnd": 817967,
+      "anchors": [
+        "sec-22-2"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/03-22-3-time-order-and-identity.md",
+      "title": "22.3. Time, order, and identity",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "3c9be2d4acf45f171c9ec4c9753cc55ae68c004c4232f8d2cb1f71c281e86f80",
+      "bytes": 1935,
+      "sourceStart": 817967,
+      "sourceEnd": 819902,
+      "anchors": [
+        "sec-22-3"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/04-22-4-who-may-write-across-regions.md",
+      "title": "22.4. Who may write across regions?",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "3e5257839578497181c63bca16ed2f6e5db2f629b6167c7654730285a2890ffb",
+      "bytes": 1752,
+      "sourceStart": 819902,
+      "sourceEnd": 821654,
+      "anchors": [
+        "sec-22-4"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/05-22-5-what-evidence-would-justify-a-switch.md",
+      "title": "22.5. What evidence would justify a switch?",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "20a7a5029f4bf37c56745aeefd7e9a695381564eede6c8b6fa67b1f9f0cc8ee1",
+      "bytes": 1357,
+      "sourceStart": 821654,
+      "sourceEnd": 823011,
+      "anchors": [
+        "sec-22-5"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/06-22-6-measure-resource-use-and-emissions.md",
+      "title": "22.6. Measure resource use and emissions",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "e44c871af545a67e178d6e8f03512a3fc45177a89249e0d3477a5acac9e6b68c",
+      "bytes": 1597,
+      "sourceStart": 823011,
+      "sourceEnd": 824608,
+      "anchors": [
+        "sec-22-6"
+      ]
+    },
+    {
+      "path": "chapters/22-choose-a-design-under-cost-and-regional-constraints/07-22-7-a-worked-architecture-decision-record.md",
+      "title": "22.7. A worked architecture decision record",
+      "group": "22. Choose a design under cost and regional constraints",
+      "sha256": "2a189a97c435dcf8442fa6ca89c104b228b3ec3d604ab6471bac9f2edf960e4c",
+      "bytes": 2167,
+      "sourceStart": 824608,
+      "sourceEnd": 826775,
+      "anchors": [
+        "sec-22-7"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/index.md",
+      "title": "23. Design projects and practice problems",
+      "group": "23. Design projects and practice problems",
+      "sha256": "dc8f24899a955dbe50194c4017085b91c00a0ca4f7fcb294026330204b962bb6",
+      "bytes": 389,
+      "sourceStart": 826775,
+      "sourceEnd": 827164,
+      "anchors": [
+        "sd-23"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/01-23-1-prepare-a-design-you-can-defend.md",
+      "title": "23.1. Prepare a design you can defend",
+      "group": "23. Design projects and practice problems",
+      "sha256": "983f146e7e7fb74f35e55c60049efe16f62fd6648903368d95ee0f7ea5735bf0",
+      "bytes": 1115,
+      "sourceStart": 827164,
+      "sourceEnd": 828279,
+      "anchors": [
+        "sec-23-1"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/02-23-2-a-design-that-grows-with-demand.md",
+      "title": "23.2. A design that grows with demand",
+      "group": "23. Design projects and practice problems",
+      "sha256": "0a1b98e5bbbaca2a0e0cf6a5df04ab0d3926bd3323be5b43e4a1b72aebeaa7fd",
+      "bytes": 3681,
+      "sourceStart": 828279,
+      "sourceEnd": 831960,
+      "anchors": [
+        "sec-23-2"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/03-23-3-investigate-an-incident-with-competing-hypotheses.md",
+      "title": "23.3. Investigate an incident with competing hypotheses",
+      "group": "23. Design projects and practice problems",
+      "sha256": "2afa936b7958ad91703a6c030902689dfe7942a66688f539d8bc7c4bc461119a",
+      "bytes": 2150,
+      "sourceStart": 831960,
+      "sourceEnd": 834110,
+      "anchors": [
+        "sec-23-3"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/04-23-4-practice-with-concurrency-delivery-and-background-jobs.md",
+      "title": "23.4. Practice with concurrency, delivery, and background jobs",
+      "group": "23. Design projects and practice problems",
+      "sha256": "38c212bf82b4210cbeda085378dbe6042be1a60535105134efa997590425b3a0",
+      "bytes": 3913,
+      "sourceStart": 834110,
+      "sourceEnd": 838023,
+      "anchors": [
+        "sec-23-4"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/05-23-5-backend-and-ai-project-on-document-retrieval.md",
+      "title": "23.5. Backend and AI project on document retrieval",
+      "group": "23. Design projects and practice problems",
+      "sha256": "058f2e7bf455b0db820a33a7232980f3c2f770b903afb6c3c39ad3b318b690cd",
+      "bytes": 4007,
+      "sourceStart": 838023,
+      "sourceEnd": 842030,
+      "anchors": [
+        "sec-23-5"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/06-23-6-independent-project-on-late-events.md",
+      "title": "23.6. Independent project on late events",
+      "group": "23. Design projects and practice problems",
+      "sha256": "ad22e14770c4821e0f3f99e5b25bc612e25b8966d9b265bdf41de6c6ecef4927",
+      "bytes": 6644,
+      "sourceStart": 842030,
+      "sourceEnd": 848674,
+      "anchors": [
+        "sec-23-6"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/07-investigate-an-incident-before-reading-the-diagnosis.md",
+      "title": "Investigate an incident before reading the diagnosis",
+      "group": "23. Design projects and practice problems",
+      "sha256": "9b9636b6c4237d82cc7842f4a2d0ca9b13c513c016e03d7fa4eaa745a6897de5",
+      "bytes": 1789,
+      "sourceStart": 848674,
+      "sourceEnd": 850463,
+      "anchors": [
+        "incidents"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/08-23-7-incident-a-why-did-database-reads-spike.md",
+      "title": "23.7. Incident A. Why did database reads spike?",
+      "group": "23. Design projects and practice problems",
+      "sha256": "b4240219e9f2642453af3f62e8b266581e1345d419068fc5480aa553330a3527",
+      "bytes": 6978,
+      "sourceStart": 850463,
+      "sourceEnd": 857441,
+      "anchors": [
+        "sec-23-7"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/09-23-8-incident-b-the-preview-service-keeps-growing.md",
+      "title": "23.8. Incident B. The preview service keeps growing",
+      "group": "23. Design projects and practice problems",
+      "sha256": "bbd76b761d2cca99045da35ae4040e5fcb0452fc0c3576a8f45db0ffb0fdd775",
+      "bytes": 10260,
+      "sourceStart": 857441,
+      "sourceEnd": 867701,
+      "anchors": [
+        "sec-23-8"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/10-23-9-incident-c-a-promotion-jumps-from-5-to-500-requests-per-second.md",
+      "title": "23.9. Incident C. A promotion jumps from 5 to 500 requests per second",
+      "group": "23. Design projects and practice problems",
+      "sha256": "0bb2165ac317dd61dd1ee5ea133e3aa56978a04f8048a66ab4fddb7a0b2ff5b3",
+      "bytes": 7801,
+      "sourceStart": 867701,
+      "sourceEnd": 875502,
+      "anchors": [
+        "sec-23-9"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/11-23-10-incident-d-find-the-bottleneck-without-seeing-the-source.md",
+      "title": "23.10. Incident D. Find the bottleneck without seeing the source",
+      "group": "23. Design projects and practice problems",
+      "sha256": "a95a708f9effd81d7e95066fc61fdd6c233d18582fe0e5816d1d861c78b14a54",
+      "bytes": 5246,
+      "sourceStart": 875502,
+      "sourceEnd": 880748,
+      "anchors": [
+        "sec-23-10"
+      ]
+    },
+    {
+      "path": "chapters/23-design-projects-and-practice-problems/12-23-11-incident-e-keep-a-regional-failure-from-becoming-a-data-breach.md",
+      "title": "23.11. Incident E. Keep a regional failure from becoming a data breach",
+      "group": "23. Design projects and practice problems",
+      "sha256": "d73e906ad6225c3930997cce41c035b97bb48578f8dc3e280e8f415a8249f154",
+      "bytes": 3387,
+      "sourceStart": 880748,
+      "sourceEnd": 884135,
+      "anchors": [
+        "sec-23-11"
+      ]
+    },
+    {
+      "path": "chapters/24-a-study-plan-based-on-demonstrated-skills/index.md",
+      "title": "24. A study plan based on demonstrated skills",
+      "group": "24. A study plan based on demonstrated skills",
+      "sha256": "24ef60ff9c7143d86b4d5ad64d6b36b56ee7a07d728ca8773c7d730bd11bc6bf",
+      "bytes": 14691,
+      "sourceStart": 884135,
+      "sourceEnd": 898826,
+      "anchors": [
+        "sd-24",
+        "short-course",
+        "partner-transfer"
+      ]
+    },
+    {
+      "path": "chapters/24-a-study-plan-based-on-demonstrated-skills/01-24-1-check-your-progress.md",
+      "title": "24.1. Check your progress",
+      "group": "24. A study plan based on demonstrated skills",
+      "sha256": "6952ece76e2ec568642a4478002cb67039d18efbbe4b38830f9b09fe48ed1cd8",
+      "bytes": 664,
+      "sourceStart": 898826,
+      "sourceEnd": 899490,
+      "anchors": [
+        "sec-24-1"
+      ]
+    },
+    {
+      "path": "chapters/24-a-study-plan-based-on-demonstrated-skills/02-24-2-experiment-notebook.md",
+      "title": "24.2. Experiment notebook",
+      "group": "24. A study plan based on demonstrated skills",
+      "sha256": "644368bfb3dc80bb7ab9f1e491fcf8abcdb823425d8ee4b2f722adfb526808d7",
+      "bytes": 972,
+      "sourceStart": 899490,
+      "sourceEnd": 900462,
+      "anchors": [
+        "sec-24-2"
+      ]
+    },
+    {
+      "path": "chapters/24-a-study-plan-based-on-demonstrated-skills/03-24-3-grade-the-evidence.md",
+      "title": "24.3. Grade the evidence",
+      "group": "24. A study plan based on demonstrated skills",
+      "sha256": "749a2a7a8940c1319d9a71a887a499a0736678cc86160433b94d9c5ab99d6c24",
+      "bytes": 1426,
+      "sourceStart": 900462,
+      "sourceEnd": 901888,
+      "anchors": [
+        "sec-24-3"
+      ]
+    },
+    {
+      "path": "chapters/24-a-study-plan-based-on-demonstrated-skills/04-24-4-choose-a-role-and-test-the-gaps.md",
+      "title": "24.4. Choose a role and test the gaps",
+      "group": "24. A study plan based on demonstrated skills",
+      "sha256": "60218d2e6e8d8c608338d4c67e75c5bafef491af6c6c615018fb65aa95ae6446",
+      "bytes": 6299,
+      "sourceStart": 901888,
+      "sourceEnd": 908187,
+      "anchors": [
+        "sec-24-4"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/index.md",
+      "title": "25. Kubernetes for backend engineers",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "d2044c7db844752a1c8a4dac9c466c27d6f3fb8366e337010fc81b5584f49feb",
+      "bytes": 1442,
+      "sourceStart": 908187,
+      "sourceEnd": 909629,
+      "anchors": [
+        "ch-25"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/01-25-1-decide-what-the-cluster-would-buy.md",
+      "title": "25.1. Decide what the cluster would buy",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "193999ca413c488129e01dfad406a7809e71dc3645fe94f46b07e0cbda6d194d",
+      "bytes": 1223,
+      "sourceStart": 909629,
+      "sourceEnd": 910852,
+      "anchors": [
+        "sec-25-1"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/02-25-2-follow-a-release-through-the-control-plane.md",
+      "title": "25.2. Follow a release through the control plane",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "27828ec80b34fcdbf866215070967f6a2806317e62cf10ac2a78638d60a98020",
+      "bytes": 4451,
+      "sourceStart": 910852,
+      "sourceEnd": 915303,
+      "anchors": [
+        "sec-25-2"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/03-25-3-trace-the-data-path-from-both-sides.md",
+      "title": "25.3. Trace the data path from both sides",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "92ca92511c5fc56f14b622be8f93fcd3406674017eea46d6fc213c0bf9dd197e",
+      "bytes": 3879,
+      "sourceStart": 915303,
+      "sourceEnd": 919182,
+      "anchors": [
+        "sec-25-3"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/04-25-4-size-placement-rollout-and-downstream-capacity-together.md",
+      "title": "25.4. Size placement, rollout and downstream capacity together",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "42f98f1f17b0f27123191ce27e7ff876f7f4e7ce16baec33f4d516db7d2ebe7e",
+      "bytes": 5840,
+      "sourceStart": 919182,
+      "sourceEnd": 925022,
+      "anchors": [
+        "sec-25-4"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/05-25-5-define-startup-serving-and-shutdown-contracts.md",
+      "title": "25.5. Define startup, serving and shutdown contracts",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "00bce1a70e0143da95e222459eee2df0af14212a46a826806ec90d47e0e28e99",
+      "bytes": 2374,
+      "sourceStart": 925022,
+      "sourceEnd": 927396,
+      "anchors": [
+        "sec-25-5"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/06-25-6-protect-the-workload-and-its-delivery-path.md",
+      "title": "25.6. Protect the workload and its delivery path",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "2e48cb7117b38e5f3a9482c6ccdac3d84dfcde0cd7e6b137691fb2da3d5b6a10",
+      "bytes": 2779,
+      "sourceStart": 927396,
+      "sourceEnd": 930175,
+      "anchors": [
+        "sec-25-6"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/07-25-7-lab-break-a-release-then-break-only-the-route.md",
+      "title": "25.7. Lab. Break a release, then break only the route",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "5a108d482761f8ec1076d44f6dd97d07869221d60518053fc948a827c27a5715",
+      "bytes": 7936,
+      "sourceStart": 930175,
+      "sourceEnd": 938111,
+      "anchors": [
+        "sec-25-7"
+      ]
+    },
+    {
+      "path": "chapters/25-kubernetes-for-backend-engineers/08-25-8-diagnose-an-unfamiliar-cluster.md",
+      "title": "25.8. Diagnose an unfamiliar cluster",
+      "group": "25. Kubernetes for backend engineers",
+      "sha256": "715bdad887a04f3e6709ce10bf59db5dc59b2bc81e0c8afe4429518a3908983a",
+      "bytes": 3286,
+      "sourceStart": 938111,
+      "sourceEnd": 941397,
+      "anchors": [
+        "sec-25-8"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/index.md",
+      "title": "26. DevOps and CI/CD. Follow a change into production",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "1475f908344b3555e0b58ab62e53ad1ace7fbd8fcae809361ec5105b760c02e2",
+      "bytes": 1699,
+      "sourceStart": 941397,
+      "sourceEnd": 943096,
+      "anchors": [
+        "ch-26"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/01-26-1-find-where-work-waits-and-where-responsibility-changes.md",
+      "title": "26.1. Find where work waits and where responsibility changes",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "db5e59b88801b59ef045087f2d309b59178f23652a46a2e681f2d3b3444bbd20",
+      "bytes": 3138,
+      "sourceStart": 943096,
+      "sourceEnd": 946234,
+      "anchors": [
+        "sec-26-1"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/02-26-2-design-checks-around-failures-they-can-catch.md",
+      "title": "26.2. Design checks around failures they can catch",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "792fa9c1752f613bb928ccecf4b3da9a9f040ca0561c6f547b03cd3518e9c459",
+      "bytes": 2695,
+      "sourceStart": 946234,
+      "sourceEnd": 948929,
+      "anchors": [
+        "sec-26-2"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/03-26-3-lab-catch-a-bad-reporting-release-and-undo-it.md",
+      "title": "26.3. Lab. Catch a bad reporting release and undo it",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "93e915bd1f3226ca6a3bfd3de3a476708da67b6ddb8a06143f5bf6dca1c2cbc6",
+      "bytes": 8648,
+      "sourceStart": 948929,
+      "sourceEnd": 957577,
+      "anchors": [
+        "sec-26-3"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/04-26-4-turn-the-lab-into-a-protected-delivery-path.md",
+      "title": "26.4. Turn the lab into a protected delivery path",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "247c11ecbff93418f9c6569e8f6e51954933436b67dae6f3b1150c3bfc83eea7",
+      "bytes": 6281,
+      "sourceStart": 957577,
+      "sourceEnd": 963858,
+      "anchors": [
+        "sec-26-4"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/05-26-5-choose-who-applies-changes-and-who-repairs-drift.md",
+      "title": "26.5. Choose who applies changes and who repairs drift",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "45e5fde1a7ea3eb7c51dd8536f13f14e1c1effbb198292f1f67d5eded6d3e1a0",
+      "bytes": 3011,
+      "sourceStart": 963858,
+      "sourceEnd": 966869,
+      "anchors": [
+        "sec-26-5"
+      ]
+    },
+    {
+      "path": "chapters/26-devops-and-ci-cd-follow-a-change-into-production/06-26-6-measure-delivery-without-rewarding-busywork.md",
+      "title": "26.6. Measure delivery without rewarding busywork",
+      "group": "26. DevOps and CI/CD. Follow a change into production",
+      "sha256": "db1ce6ef617cbb308fdbcc13e12c920c950bdefc29892787898f1c3982227f76",
+      "bytes": 5230,
+      "sourceStart": 966869,
+      "sourceEnd": 972099,
+      "anchors": [
+        "sec-26-6"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/index.md",
+      "title": "27. Site reliability engineering in practice",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "a66c9eb6252f3c4f4fcf1629dbdcb689ca06803dabfe3fe1af6961144956d9ed",
+      "bytes": 2012,
+      "sourceStart": 972099,
+      "sourceEnd": 974111,
+      "anchors": [
+        "ch-27"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/01-27-1-decide-who-operates-the-service.md",
+      "title": "27.1. Decide who operates the service",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "40570e131a295cf1160979a7a333229f1126bc4046c3388e69f936a0e718563c",
+      "bytes": 2536,
+      "sourceStart": 974111,
+      "sourceEnd": 976647,
+      "anchors": [
+        "sec-27-1"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/02-27-2-review-production-readiness-with-evidence.md",
+      "title": "27.2. Review production readiness with evidence",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "d7fae70fa48d58817d31f69af61c9d13e48302be3ae09019450891d136acee5c",
+      "bytes": 3244,
+      "sourceStart": 976647,
+      "sourceEnd": 979891,
+      "anchors": [
+        "sec-27-2"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/03-27-3-turn-an-error-budget-into-a-release-decision.md",
+      "title": "27.3. Turn an error budget into a release decision",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "1692765b18594908c8ef588debb2cbe22c933dc676fb320557a191fce7299d00",
+      "bytes": 5776,
+      "sourceStart": 979891,
+      "sourceEnd": 985667,
+      "anchors": [
+        "sec-27-3"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/04-27-4-forecast-capacity-through-loss-and-recovery.md",
+      "title": "27.4. Forecast capacity through loss and recovery",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "fda7dadee49f88561c29e6285918636057ae63214e64bb26e776dc70eb01d57d",
+      "bytes": 2729,
+      "sourceStart": 985667,
+      "sourceEnd": 988396,
+      "anchors": [
+        "sec-27-4"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/05-27-5-measure-toil-and-protect-engineering-time.md",
+      "title": "27.5. Measure toil and protect engineering time",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "44f525c8218ee815b3d0796a5ca701502bfc2cc5011f4e30347eb92d12db4fee",
+      "bytes": 2498,
+      "sourceStart": 988396,
+      "sourceEnd": 990894,
+      "anchors": [
+        "sec-27-5"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/06-27-6-design-an-on-call-rotation-people-can-sustain.md",
+      "title": "27.6. Design an on-call rotation people can sustain",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "fdeb9b3ca01591b33611a65e6c433043010e48d85b10fe793518fa934f2e28ca",
+      "bytes": 2400,
+      "sourceStart": 990894,
+      "sourceEnd": 993294,
+      "anchors": [
+        "sec-27-6"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/07-27-7-command-an-incident-and-communicate-uncertainty.md",
+      "title": "27.7. Command an incident and communicate uncertainty",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "32ab153ae41cee772d767e885a47c18d6ddaf9fc2a1bd1ac0dfecaf01e975e86",
+      "bytes": 6933,
+      "sourceStart": 993294,
+      "sourceEnd": 1000227,
+      "anchors": [
+        "sec-27-7"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/08-27-8-learn-from-incidents-and-rehearse-recovery.md",
+      "title": "27.8. Learn from incidents and rehearse recovery",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "29a40416c02dfc9fcc70fac5e717d16c5f82b7e475c5fc03fe2471ed61805d16",
+      "bytes": 4324,
+      "sourceStart": 1000227,
+      "sourceEnd": 1004551,
+      "anchors": [
+        "sec-27-8"
+      ]
+    },
+    {
+      "path": "chapters/27-site-reliability-engineering-in-practice/09-27-9-run-a-reliability-review-and-defend-the-next-investment.md",
+      "title": "27.9. Run a reliability review and defend the next investment",
+      "group": "27. Site reliability engineering in practice",
+      "sha256": "48f177da54ed5a12fd981cc6bf981c2199abf0247adece516f1174de4418dc17",
+      "bytes": 2065,
+      "sourceStart": 1004551,
+      "sourceEnd": 1006616,
+      "anchors": [
+        "sec-27-9"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/index.md",
+      "title": "28. Forward deployed engineering",
+      "group": "28. Forward deployed engineering",
+      "sha256": "bf217af310e2453ab2d8f62e1cdbd52b416eb04d0b0f7ceabd0a6e71dccd73e9",
+      "bytes": 1484,
+      "sourceStart": 1006616,
+      "sourceEnd": 1008100,
+      "anchors": [
+        "ch-28"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/01-28-1-what-the-engineer-owns.md",
+      "title": "28.1. What the engineer owns",
+      "group": "28. Forward deployed engineering",
+      "sha256": "85e6759594227fdd067cdfd2e535e00f6e45ed44e4f0392f45e143e9095d7c8b",
+      "bytes": 1589,
+      "sourceStart": 1008100,
+      "sourceEnd": 1009689,
+      "anchors": [
+        "sec-28-1"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/02-28-2-discover-the-actual-workflow.md",
+      "title": "28.2. Discover the actual workflow",
+      "group": "28. Forward deployed engineering",
+      "sha256": "e6c68a86f08c379bfbc9ac89eb293fc491c045fd31b41bb414cf4bce75ea1e2c",
+      "bytes": 4537,
+      "sourceStart": 1009689,
+      "sourceEnd": 1014226,
+      "anchors": [
+        "sec-28-2"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/03-28-3-translate-the-promise-into-acceptance-tests.md",
+      "title": "28.3. Translate the promise into acceptance tests",
+      "group": "28. Forward deployed engineering",
+      "sha256": "490bb9c3a96c720305050601be0a9332ca067c790fa244450ab9368bb313af60",
+      "bytes": 2393,
+      "sourceStart": 1014226,
+      "sourceEnd": 1016619,
+      "anchors": [
+        "sec-28-3"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/04-28-4-fit-the-software-to-the-customer-s-environment.md",
+      "title": "28.4. Fit the software to the customer’s environment",
+      "group": "28. Forward deployed engineering",
+      "sha256": "673b94db2f4ef06e8b4f877a4965eea0d68113bff0a35e69f338bca25f118f7d",
+      "bytes": 3708,
+      "sourceStart": 1016619,
+      "sourceEnd": 1020327,
+      "anchors": [
+        "sec-28-4"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/05-28-5-make-the-integration-contract-explicit.md",
+      "title": "28.5. Make the integration contract explicit",
+      "group": "28. Forward deployed engineering",
+      "sha256": "c5ec1ec0bb054fa51f2ab85b002758b931929cbdd4ba21ded6ebca391f60beed",
+      "bytes": 8236,
+      "sourceStart": 1020327,
+      "sourceEnd": 1028563,
+      "anchors": [
+        "sec-28-5"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/06-28-6-debug-when-the-customer-controls-the-environment.md",
+      "title": "28.6. Debug when the customer controls the environment",
+      "group": "28. Forward deployed engineering",
+      "sha256": "1ff14bd89be33dee69e8cad87360473f7acb0d28ff9e903739c3d4b1b4df0145",
+      "bytes": 2576,
+      "sourceStart": 1028563,
+      "sourceEnd": 1031139,
+      "anchors": [
+        "sec-28-6"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/07-28-7-evaluate-a-pilot-without-hiding-failures.md",
+      "title": "28.7. Evaluate a pilot without hiding failures",
+      "group": "28. Forward deployed engineering",
+      "sha256": "ef9c4b4077209bd91587fc13320114e74cd88415b637bffd5525b81e23ed9b20",
+      "bytes": 4627,
+      "sourceStart": 1031139,
+      "sourceEnd": 1035766,
+      "anchors": [
+        "sec-28-7"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/08-28-8-add-ai-only-where-the-remaining-errors-justify-it.md",
+      "title": "28.8. Add AI only where the remaining errors justify it",
+      "group": "28. Forward deployed engineering",
+      "sha256": "91cfb54fe693cf8290e5d0c90e7fd45fba84d134e056b21dbe1542102d684428",
+      "bytes": 2625,
+      "sourceStart": 1035766,
+      "sourceEnd": 1038391,
+      "anchors": [
+        "sec-28-8"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/09-28-9-launch-transfer-ownership-and-remove-temporary-access.md",
+      "title": "28.9. Launch, transfer ownership and remove temporary access",
+      "group": "28. Forward deployed engineering",
+      "sha256": "37a7b8a1a6e4111f87c7170546f7f47f3ee5d57092ec489a5e07ef6b1b95cf6b",
+      "bytes": 4426,
+      "sourceStart": 1038391,
+      "sourceEnd": 1042817,
+      "anchors": [
+        "sec-28-9"
+      ]
+    },
+    {
+      "path": "chapters/28-forward-deployed-engineering/10-28-10-second-engagement-evaluate-an-ai-drafting-assistant.md",
+      "title": "28.10. Second engagement. Evaluate an AI drafting assistant",
+      "group": "28. Forward deployed engineering",
+      "sha256": "e9d4f6f3bf341cfe84efb8872d0b3cb2e7f15209fadc6a42fe51b3656ea53f98",
+      "bytes": 9311,
+      "sourceStart": 1042817,
+      "sourceEnd": 1052128,
+      "anchors": [
+        "sec-28-10"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/index.md",
+      "title": "29. Field project. Operate a service at two customer sites",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "9ea547cf6d23c8786bd775091c8523b4ce8757cb39a032265ee8c02f3dcbba63",
+      "bytes": 1539,
+      "sourceStart": 1052128,
+      "sourceEnd": 1053667,
+      "anchors": [
+        "ch-29"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/01-29-1-turn-a-complaint-into-a-testable-agreement.md",
+      "title": "29.1. Turn a complaint into a testable agreement",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "d7883126c0a1bbb0cca0817323d864ade60d2e582bb9d0149cb803c859193674",
+      "bytes": 2403,
+      "sourceStart": 1053667,
+      "sourceEnd": 1056070,
+      "anchors": [
+        "sec-29-1"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/02-29-2-design-the-denominator-before-the-api.md",
+      "title": "29.2. Design the denominator before the API",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "a98339328166856acb63d1f2612a0c3b5b623a56d2017d04d57b04315c42a1a2",
+      "bytes": 3962,
+      "sourceStart": 1056070,
+      "sourceEnd": 1060032,
+      "anchors": [
+        "sec-29-2"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/03-29-3-run-the-reconciliation-experiment.md",
+      "title": "29.3. Run the reconciliation experiment",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "6027577aca98c1ec1f2e7f77da23bdf5b57f4848119fef3370a7f728cfda2477",
+      "bytes": 7397,
+      "sourceStart": 1060032,
+      "sourceEnd": 1067429,
+      "anchors": [
+        "sec-29-3"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/04-29-4-respond-under-uncertainty.md",
+      "title": "29.4. Respond under uncertainty",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "0b4e85d544619cbcb791b402402a2244ba772a5dcce4d11d3ddb8e6966d74939",
+      "bytes": 3446,
+      "sourceStart": 1067429,
+      "sourceEnd": 1070875,
+      "anchors": [
+        "sec-29-4"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/05-29-5-turn-the-fixture-into-a-deployable-project.md",
+      "title": "29.5. Turn the fixture into a deployable project",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "928db04fe457d8949b18597442a00a8046d13a17bab35c561bcde3720f2638f4",
+      "bytes": 3313,
+      "sourceStart": 1070875,
+      "sourceEnd": 1074188,
+      "anchors": [
+        "sec-29-5"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/06-29-6-defend-the-decision-in-front-of-a-customer.md",
+      "title": "29.6. Defend the decision in front of a customer",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "0293226a2a49c17039e4c88e24191a3c64504aedb15439fbfb577055bc0cb7f8",
+      "bytes": 1752,
+      "sourceStart": 1074188,
+      "sourceEnd": 1075940,
+      "anchors": [
+        "sec-29-6"
+      ]
+    },
+    {
+      "path": "chapters/29-field-project-operate-a-service-at-two-customer-sites/07-29-7-investigate-a-running-two-site-service.md",
+      "title": "29.7. Investigate a running two-site service",
+      "group": "29. Field project. Operate a service at two customer sites",
+      "sha256": "6aa3a34ba11436c4242f5459596a56227634d440d5ee6961eb5ef5143158bb6d",
+      "bytes": 3178,
+      "sourceStart": 1075940,
+      "sourceEnd": 1079118,
+      "anchors": [
+        "sec-29-7"
+      ]
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/index.md",
+      "title": "Appendix A. Formula index",
+      "group": "Appendix A. Formula index",
+      "sha256": "d978720a76c1b58ec97db22945db6d5ff252ac99f79629cb6d96a4bfd6ad138d",
+      "bytes": 2661,
+      "sourceStart": 1079118,
+      "sourceEnd": 1081779,
+      "anchors": [
+        "sd-25"
+      ]
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/01-choose-an-equation-and-test-its-limits.md",
+      "title": "Choose an equation and test its limits",
+      "group": "Appendix A. Formula index",
+      "sha256": "c1c81371e50af51f1aa35d70f511c55b1b6cc0837b997b8e71c6b2346449fdad",
+      "bytes": 1746,
+      "sourceStart": 1081779,
+      "sourceEnd": 1083525,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/02-a-worked-calculation-for-each-chapter.md",
+      "title": "A worked calculation for each chapter",
+      "group": "Appendix A. Formula index",
+      "sha256": "21f0f59103baa0fe78dc10501acd432e503f5f14ea62c44de7494fc175ac38ee",
+      "bytes": 10551,
+      "sourceStart": 1083525,
+      "sourceEnd": 1094076,
+      "anchors": [
+        "math-map"
+      ]
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/03-calculations-for-delivery-repair-and-optimization.md",
+      "title": "Calculations for delivery, repair and optimization",
+      "group": "Appendix A. Formula index",
+      "sha256": "94fe1971562b29a28fb0b4bb6ce6cb6275c82eb538581612a7a864c1c1ae3f6e",
+      "bytes": 3992,
+      "sourceStart": 1094076,
+      "sourceEnd": 1098068,
+      "anchors": [
+        "operating-math"
+      ]
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/04-foundation-formulas.md",
+      "title": "Foundation formulas",
+      "group": "Appendix A. Formula index",
+      "sha256": "492b6c8a1b3531e2f817d7565d8a2a2781f41f2ac3b83015089435e11d5f341e",
+      "bytes": 1237,
+      "sourceStart": 1098068,
+      "sourceEnd": 1099305,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/05-investigating-failures.md",
+      "title": "Investigating failures",
+      "group": "Appendix A. Formula index",
+      "sha256": "001cefc376fe39b82a9e049141c69dda12dc2e01080f1d31bde022dda948113a",
+      "bytes": 1587,
+      "sourceStart": 1099305,
+      "sourceEnd": 1100892,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/06-operating-and-delivering-software.md",
+      "title": "Operating and delivering software",
+      "group": "Appendix A. Formula index",
+      "sha256": "e21b000b9d60cc81f46501e868a59424a17444150acabe02989f327c4dbcf43e",
+      "bytes": 2341,
+      "sourceStart": 1100892,
+      "sourceEnd": 1103233,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/07-main-course-formulas.md",
+      "title": "Main course formulas",
+      "group": "Appendix A. Formula index",
+      "sha256": "bcadef6296021c00bde2bba86ad3a692d7c31156226f079e961f821b1be05ca6",
+      "bytes": 8294,
+      "sourceStart": 1103233,
+      "sourceEnd": 1111527,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/08-model-dependent-formulas.md",
+      "title": "Model-dependent formulas",
+      "group": "Appendix A. Formula index",
+      "sha256": "8523318d282c31c1c5a338184a7cea2e6ec998d4017fa14909085cd05bda8353",
+      "bytes": 3930,
+      "sourceStart": 1111527,
+      "sourceEnd": 1115457,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/09-definitions-to-check-before-comparing-reports.md",
+      "title": "Definitions to check before comparing reports",
+      "group": "Appendix A. Formula index",
+      "sha256": "a919a0d8ee797b4b19f08a8fd9621686ea1e12922eb155fc6de1effc953f489f",
+      "bytes": 541,
+      "sourceStart": 1115457,
+      "sourceEnd": 1115998,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-a-formula-index/10-quick-checks.md",
+      "title": "Quick checks",
+      "group": "Appendix A. Formula index",
+      "sha256": "b299ed7724beb6073babb8f676d821a74a30af47a03c45f5597d7346dd9fe13b",
+      "bytes": 988,
+      "sourceStart": 1115998,
+      "sourceEnd": 1116986,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/index.md",
+      "title": "Appendix B. Reading list and lab evidence",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "6a62eedc7f25a88dc152d5384aeeb48211eded44fdcd785f8c929617e7b2db19",
+      "bytes": 89,
+      "sourceStart": 1116986,
+      "sourceEnd": 1117075,
+      "anchors": [
+        "sd-26"
+      ]
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/01-how-to-check-a-claim-in-this-edition.md",
+      "title": "How to check a claim in this edition",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "a9bbd79b82744c80363e2302852de8c50f0f5e0d78a0122dedfdf4f78abead7d",
+      "bytes": 4640,
+      "sourceStart": 1117075,
+      "sourceEnd": 1121715,
+      "anchors": [
+        "verification-map"
+      ]
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/02-what-the-additional-exercises-establish.md",
+      "title": "What the additional exercises establish",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "c6a90ae13531bf977a9e670fb2817b839a70a847a39330ae6fc0e890e4a78a32",
+      "bytes": 2860,
+      "sourceStart": 1121715,
+      "sourceEnd": 1124575,
+      "anchors": [
+        "ops-evidence"
+      ]
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/03-what-was-tested-for-chapters-25-29.md",
+      "title": "What was tested for Chapters 25–29",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "9b200f04b0e65d71946b8e5c469445a18a1ccece47f98bf6139874cd33092088",
+      "bytes": 1915,
+      "sourceStart": 1124575,
+      "sourceEnd": 1126490,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/04-evidence-for-the-runtime-and-failure-investigations.md",
+      "title": "Evidence for the runtime and failure investigations",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "f725ee8c5c91b505d566d3a1bf07c244e5a8a52c2d5d889ca99967924197e490",
+      "bytes": 2410,
+      "sourceStart": 1126490,
+      "sourceEnd": 1128900,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/05-what-was-checked-for-part-0.md",
+      "title": "What was checked for Part 0",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "dcdb86a05e6c0267d63827f084316e14ab095672dfd25473aa88e0d7ff75b269",
+      "bytes": 1436,
+      "sourceStart": 1128900,
+      "sourceEnd": 1130336,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/06-reading-for-the-main-course.md",
+      "title": "Reading for the main course",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "b95a775e4af23b5fee2cb94d8ac715f07116391d2d8b75b80680b3986bfff815",
+      "bytes": 2814,
+      "sourceStart": 1130336,
+      "sourceEnd": 1133150,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/07-what-the-main-course-labs-verified.md",
+      "title": "What the main course labs verified",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "8f58cbef56e00f18d05f4bbd4a0f5c7a931bf86111560d9599881f98111ff821",
+      "bytes": 1451,
+      "sourceStart": 1133150,
+      "sourceEnd": 1134601,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-b-reading-list-and-lab-evidence/08-the-112-confirmations.md",
+      "title": "The 112 confirmations",
+      "group": "Appendix B. Reading list and lab evidence",
+      "sha256": "885e5ef801e4f2882905c021e88d832712f7c6cce71c18f67d9df77dffcb2945",
+      "bytes": 479,
+      "sourceStart": 1134601,
+      "sourceEnd": 1135080,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/index.md",
+      "title": "Appendix C. Coverage, limits, and the original slides",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "0abd2a1f6de17cc25d8a4eedf341f8be70bb296e302b3a117c72490a45acd12f",
+      "bytes": 102,
+      "sourceStart": 1135080,
+      "sourceEnd": 1135182,
+      "anchors": [
+        "sd-27"
+      ]
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/01-where-the-reasoning-needs-a-second-check.md",
+      "title": "Where the reasoning needs a second check",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "ef6c67927213c545fd48c90c19b4b3cf02cf4a8a941241a08e9d4885140905b2",
+      "bytes": 906,
+      "sourceStart": 1135182,
+      "sourceEnd": 1136088,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/02-coverage-audit-for-deployment-reliability-and-field-engineering.md",
+      "title": "Coverage audit for deployment, reliability and field engineering",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "56f03adb3d9a65ab3cf5f39929e7535d94a273a2c27c35ccc467615af49c193d",
+      "bytes": 2439,
+      "sourceStart": 1136088,
+      "sourceEnd": 1138527,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/03-c-1-what-you-can-practice.md",
+      "title": "C.1. What you can practice",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "74dfe7d71cd4bbe4be88c061da0b1a41bada92b581b17aef4465fd41c3a639c8",
+      "bytes": 2803,
+      "sourceStart": 1138527,
+      "sourceEnd": 1141330,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/04-c-2-common-mistakes-to-catch-in-a-review.md",
+      "title": "C.2. Common mistakes to catch in a review",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "37b9320190e9a1eca11f7a13b9385a5e01872ff7d66cba4030b22aaa8060c901",
+      "bytes": 1742,
+      "sourceStart": 1141330,
+      "sourceEnd": 1143072,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/05-c-3-when-to-study-further.md",
+      "title": "C.3. When to study further",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "d9e34be456a0d409b23b14d49edc53b580fe0185f7d84dc9f614cc72131a67b1",
+      "bytes": 640,
+      "sourceStart": 1143072,
+      "sourceEnd": 1143712,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-c-coverage-limits-and-the-original-slides/06-c-4-optional-guide-to-the-tu-e-slides.md",
+      "title": "C.4. Optional guide to the TủĐề slides",
+      "group": "Appendix C. Coverage, limits, and the original slides",
+      "sha256": "c3d83ce37c69b59855888de86a7912db0a924187d3ea81adfdf09802dc637265",
+      "bytes": 1695,
+      "sourceStart": 1143712,
+      "sourceEnd": 1145407,
+      "anchors": []
+    },
+    {
+      "path": "chapters/appendix-d-incident-reviews-and-simulator-source/index.md",
+      "title": "Appendix D. Incident reviews and simulator source",
+      "group": "Appendix D. Incident reviews and simulator source",
+      "sha256": "9413cf912908114e31f2ff4db3b9a158824b5d6a0fde1a78eab6ad35bfe5ad8c",
+      "bytes": 516,
+      "sourceStart": 1145407,
+      "sourceEnd": 1145923,
+      "anchors": [
+        "sd-28"
+      ]
+    },
+    {
+      "path": "chapters/appendix-d-incident-reviews-and-simulator-source/01-a-postgresql-reads.md",
+      "title": "A. PostgreSQL reads",
+      "group": "Appendix D. Incident reviews and simulator source",
+      "sha256": "6d2e1dbe5a5b4c299247c885d04c3d11cf0515a995fdf6af651c4c42d2f1448e",
+      "bytes": 7001,
+      "sourceStart": 1145923,
+      "sourceEnd": 1152924,
+      "anchors": [
+        "answer-a"
+      ]
+    },
+    {
+      "path": "chapters/appendix-d-incident-reviews-and-simulator-source/02-b-native-memory.md",
+      "title": "B. Native memory",
+      "group": "Appendix D. Incident reviews and simulator source",
+      "sha256": "f6dc66bc5b0a169f827200e066636b7a9e81ea0ba969d320e92bd4343ea9e161",
+      "bytes": 3283,
+      "sourceStart": 1152924,
+      "sourceEnd": 1156207,
+      "anchors": [
+        "answer-b"
+      ]
+    },
+    {
+      "path": "chapters/appendix-d-incident-reviews-and-simulator-source/03-c-concurrent-claims.md",
+      "title": "C. Concurrent claims",
+      "group": "Appendix D. Incident reviews and simulator source",
+      "sha256": "fd8221677cd7d24b4034837d07a97272fc61f4a9503c2f4428888b79474015f0",
+      "bytes": 5415,
+      "sourceStart": 1156207,
+      "sourceEnd": 1161622,
+      "anchors": [
+        "answer-c"
+      ]
+    },
+    {
+      "path": "chapters/appendix-d-incident-reviews-and-simulator-source/04-d-hidden-constraint.md",
+      "title": "D. Hidden constraint",
+      "group": "Appendix D. Incident reviews and simulator source",
+      "sha256": "795bbae2006665b9a7e2246da7a5e91ca501867700d602ac693cd14458fd7365",
+      "bytes": 4606,
+      "sourceStart": 1161622,
+      "sourceEnd": 1166228,
+      "anchors": [
+        "answer-d"
+      ]
+    },
+    {
+      "path": "chapters/appendix-d-incident-reviews-and-simulator-source/05-e-regional-isolation.md",
+      "title": "E. Regional isolation",
+      "group": "Appendix D. Incident reviews and simulator source",
+      "sha256": "e43df7a371163055deb6cddb483d358bb59fa147e538fc16cdd42e4a18d2b1cc",
+      "bytes": 3696,
+      "sourceStart": 1166228,
+      "sourceEnd": 1169924,
+      "anchors": [
+        "answer-e"
+      ]
+    }
+  ]
+}
