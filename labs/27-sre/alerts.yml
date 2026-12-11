@@ -1,0 +1,40 @@
+groups:
+  - name: registration-lab
+    interval: 1m
+    rules:
+      - record: site:registration_burn:rate5m
+        expr: |
+          sum by (site) (rate(lab_registration_bad_total[5m]))
+          / sum by (site) (rate(lab_registration_eligible_total[5m])) / 0.001
+      - record: site:registration_burn:rate1h
+        expr: |
+          sum by (site) (rate(lab_registration_bad_total[1h]))
+          / sum by (site) (rate(lab_registration_eligible_total[1h])) / 0.001
+      - alert: RegistrationFastBurn
+        expr: |
+          (site:registration_burn:rate1h > 14.4)
+          and on (site) (site:registration_burn:rate5m > 14.4)
+        labels:
+          severity: page
+        annotations:
+          summary: "Hold expansion at {{ $labels.site }} and inspect the canary."
+      - alert: RegistrationEvidenceMissing
+        expr: |
+          (max by (site) (lab_registration_site_expected) == 1)
+          unless on (site)
+          (
+            (time() - max by (site) (lab_registration_checkpoint_seconds) <= 90)
+            and on (site) (time() - max by (site) (lab_registration_checkpoint_seconds) >= 0)
+            and on (site) count by (site) (lab_registration_bad_total)
+            and on (site) count by (site) (lab_registration_eligible_total)
+          )
+        labels:
+          severity: page
+        annotations:
+          summary: "Verify {{ $labels.site }} independently. Do not infer recovery."
+      - alert: RegistrationRosterMissing
+        expr: absent(lab_registration_site_expected)
+        labels:
+          severity: page
+        annotations:
+          summary: "Restore independent site inventory."

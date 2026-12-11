@@ -1,0 +1,86 @@
+rule_files: [alerts.yml]
+evaluation_interval: 1m
+tests:
+  - name: canary-fails-then-telemetry-stalls
+    interval: 1m
+    input_series:
+      - series: 'lab_registration_site_expected{site="B"}'
+        values: '1+0x75'
+      - series: 'lab_registration_checkpoint_seconds{site="B"}'
+        values: '0+60x65 _ _ _ 4140+60x6'
+      - series: 'lab_registration_eligible_total{site="B"}'
+        values: '0+1000x65 _ _ _ 69000+1000x6'
+      - series: 'lab_registration_bad_total{site="B"}'
+        values: '0+0x60 200+200x4 _ _ _ 1000+0x6'
+      - series: 'lab_registration_site_expected{site="A"}'
+        values: '1+0x75'
+      - series: 'lab_registration_checkpoint_seconds{site="A"}'
+        values: '0+60x75'
+      - series: 'lab_registration_eligible_total{site="A"}'
+        values: '0+1000x75'
+      - series: 'lab_registration_bad_total{site="A"}'
+        values: '0+0x75'
+    alert_rule_test:
+      - eval_time: 64m
+        alertname: RegistrationFastBurn
+        exp_alerts: []
+      - eval_time: 65m
+        alertname: RegistrationFastBurn
+        exp_alerts:
+          - exp_labels: {site: B, severity: page}
+            exp_annotations: {summary: "Hold expansion at B and inspect the canary."}
+      - eval_time: 66m
+        alertname: RegistrationEvidenceMissing
+        exp_alerts: []
+      - eval_time: 67m
+        alertname: RegistrationEvidenceMissing
+        exp_alerts:
+          - exp_labels: {site: B, severity: page}
+            exp_annotations: {summary: "Verify B independently. Do not infer recovery."}
+      - eval_time: 69m
+        alertname: RegistrationEvidenceMissing
+        exp_alerts: []
+      - eval_time: 73m
+        alertname: RegistrationFastBurn
+        exp_alerts: []
+  - name: idle-site-fresh-and-absent-site
+    interval: 1m
+    input_series:
+      - series: 'lab_registration_site_expected{site="silent"}'
+        values: '1+0x6'
+      - series: 'lab_registration_site_expected{site="idle"}'
+        values: '1+0x6'
+      - series: 'lab_registration_checkpoint_seconds{site="idle"}'
+        values: '0+60x6'
+      - series: 'lab_registration_eligible_total{site="idle"}'
+        values: '0+0x6'
+      - series: 'lab_registration_bad_total{site="idle"}'
+        values: '0+0x6'
+    alert_rule_test:
+      - eval_time: 6m
+        alertname: RegistrationFastBurn
+        exp_alerts: []
+      - eval_time: 6m
+        alertname: RegistrationEvidenceMissing
+        exp_alerts:
+          - exp_labels: {site: silent, severity: page}
+            exp_annotations: {summary: "Verify silent independently. Do not infer recovery."}
+  - name: inventory-vanishes
+    interval: 1m
+    alert_rule_test:
+      - eval_time: 6m
+        alertname: RegistrationRosterMissing
+        exp_alerts:
+          - exp_labels: {severity: page}
+            exp_annotations: {summary: "Restore independent site inventory."}
+  - name: short-spike-alone
+    interval: 1m
+    input_series:
+      - series: 'lab_registration_eligible_total{site="A"}'
+        values: '0+1000x65'
+      - series: 'lab_registration_bad_total{site="A"}'
+        values: '0+0x64 500'
+    alert_rule_test:
+      - eval_time: 65m
+        alertname: RegistrationFastBurn
+        exp_alerts: []
