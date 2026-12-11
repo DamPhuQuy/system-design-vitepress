@@ -49,7 +49,29 @@
   cursor: pointer;
 }
 
+.book-content pre {
+  margin-block: 1.25rem;
+  padding: 0.875rem 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--color-fd-border);
+  border-radius: 0.5rem;
+  background-color: var(--color-fd-card);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.book-content pre > code {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
 .book-content pre.shiki {
+  --padding-left: 0px;
+  --padding-right: 0px;
   color: var(--shiki-light);
   background-color: var(--shiki-light-bg);
 }
