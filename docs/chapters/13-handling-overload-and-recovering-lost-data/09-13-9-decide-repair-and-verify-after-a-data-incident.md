@@ -1,0 +1,106 @@
+
+<a id="sec-13-9"></a>
+
+### 13.9. Decide, repair, and verify after a data incident
+
+At 09:10 an instructor says three confirmed seats now belong to the wrong students. The API is healthy, and the database has a recent backup. Restarting the service would change nothing. Restoring the whole database could erase registrations that arrived after the backup. First decide what is unsafe, preserve evidence, and establish which records are wrong.
+
+This section provides a working path from symptom to safe service. It complements the recovery targets and failover exercise in 13.6–13.7. Use it for a mistaken migration, application defect, partial restore, accidental deletion, duplicate effect, or a suspected compromise. The steps are decision gates: if evidence is insufficient, keep the affected operation paused and make the uncertainty explicit.
+
+#### Start with the user-visible symptom
+
+Record what a person could not do or what wrong result they saw, not only which dashboard changed. Capture the first known bad time, last known good time, affected tenant or workflow, reported operation IDs, current release and configuration, and the source used to establish each fact. Preserve original reports. A duplicate confirmation could mean one committed seat with two emails, two committed seats, or a retry that never committed. Those require different repairs.
+
+Use a quick incident decision map. Work downward from evidence; do not infer the cause from the symptom alone.
+
+| Symptom | Discriminating evidence | Contain now | Roll back or abort when… | Independent recovery check |
+|---|---|---|---|---|
+| Users time out, then retry; outcome is unclear | Stable intent IDs; database commit or audit record; downstream receipt; whether the first attempt is still running | Stop uncontrolled retries for the affected write; preserve lookup and mark the result pending | The previous path is compatible with existing writes and no migration or external effect makes reversal unsafe | Resolve every sampled intent from an independent ledger; count committed, rejected, duplicate and unresolved outcomes |
+| Counts fall or rows disappear | Backup and WAL target; deletion/audit history; expected business keys; object versions | Stop cleanup, retention jobs and destructive writes; isolate the affected tenant if possible | The defect is in a reversible code/config path and old code can read the current schema/data | Compare keyed records, not just totals; verify constraints, owners, versions and associated objects |
+| Correct count, wrong owner or wrong content | Per-key history, authorization decision, release/config revision, joins and cache/object version | Disable the faulty read/write path; block sensitive exports; preserve cache and audit evidence before invalidation | Old logic will not repeat the bad write, and its schema contract remains valid | Probe allowed and forbidden identities; compare every affected key with the authoritative source and verify no cross-tenant result |
+| New release stalls or only one route fails | Desired and observed revision, image digest, Service/EndpointSlice or gateway config, events, logs, real client path | Hold rollout; keep the last known good route or disable the affected feature | The previous version can safely operate against the current schema and persisted events | Test from the affected client path and verify sustained success, not only a ready Pod or successful command |
+| Backup restores, but recovery is incomplete | Base backup identity, WAL range/timeline, marker commits, key/config availability, object-store versions | Keep outbound effects disabled; restrict reads/writes to the recovery environment | Promotion is safe only after one writer is established and the selected history is accepted | Reconcile acknowledged IDs and business invariants; check object references, permissions, pending jobs and external effects |
+| Service returns but backlog grows | Useful completion rate, new arrival rate, oldest-item age, retry rate and downstream wait | Reserve capacity for current critical work; cap replay and retries; shed optional work | Roll back a capacity-consuming change if it is compatible and reverses safely | Verify useful completions exceed arrivals long enough to drain work within its actual deadline |
+
+Every containment action needs a scope, owner, expected observation, expiry or review time, and reversal condition. Prefer an action that blocks additional harm while retaining status lookup and diagnostic evidence. A global shutdown may be necessary for shared authority failure. Otherwise isolate by operation, tenant, region or release. Do not clear a queue or invalidate caches until you know whether they contain the only copy of pending work or useful forensic evidence.
+
+#### Check the recovery chain before selecting a restore point
+
+A backup chain has at least three identities: the base backup, the WAL timeline and archived segment range, and the point selected for recovery. A successful copy job does not prove these form a usable chain. Before restoring, record the database system identifier, backup start/stop positions, backup manifest, timeline history and intended target. Check that required WAL is continuous from the start of the base backup through the target. PostgreSQL PITR requires that sequence; after a recovery, a new timeline can branch from an older one. Choose a timeline deliberately rather than assuming the newest segment belongs to the desired history. The [PostgreSQL continuous-archiving guide](https://www.postgresql.org/docs/current/continuous-archiving.html) describes these requirements.
+
+For a base backup created with `pg_basebackup`, run `pg_verifybackup` with the tool version appropriate to the backup. It checks files against the manifest. When WAL parsing is enabled and supported, it checks the WAL needed to recover the base backup. Verify later WAL through the chosen target separately. Choose a base backup completed by that target and test replay to it. It does not prove the application’s business state is right, that keys can be retrieved, that external objects match, or that a restore meets the service target. Confirm the version-specific behavior in [pg_verifybackup documentation](https://www.postgresql.org/docs/current/app-pgverifybackup.html). If a backup method does not create a PostgreSQL manifest, use its documented integrity check and still perform an isolated restore.
+
+Before starting, check that you have the recovery credentials, encryption keys, extension packages, configuration, DNS/network steps, correct object-store versions, and enough clean capacity. Restore into a separate environment with live email, payments, webhooks, and user traffic disabled. Record the start time and each step. If the backup is from an earlier point than the object store, the common valid state may be earlier still: a database row marked ready cannot be trusted if its object version is absent or mismatched.
+
+Use known markers that were committed by the application and recorded independently. A marker created only in the database cannot reveal whether an acknowledged transaction vanished. Compare the restored marker set with external receipts or a separate durable intent ledger. If the evidence source is itself in the failed account or failure domain, identify that limitation before making a zero-loss claim. A restore is a candidate state, not yet recovered service.
+
+#### Freeze and preserve evidence before changing data
+
+First stop the faulty writer or route through its owning control. Confirm the stop from an independent path. Account for in-flight transactions and workers: a paused queue does not cancel work already delivered downstream. If a region or primary might still accept writes, establish and verify fencing before allowing another writer. A DNS change alone does not fence existing connections. The PostgreSQL failover guide explicitly leaves failure detection and old-primary handling to the surrounding system ([failover documentation](https://www.postgresql.org/docs/current/warm-standby-failover.html)).
+
+Create a restricted incident evidence set before repair: untouched database/volume snapshot or backup identifiers; WAL and timeline identifiers; release, configuration and migration revisions; query text and parameters used to identify affected keys; export of relevant before-images; audit events; request/intent IDs; external receipts; object version IDs; and operator actions with timestamps and time zones. Hash files and manifests, record who collected them, and copy them to a separately controlled location. A local hash detects accidental edits; it does not stop an owner from replacing both file and hash. Use an append-only or WORM evidence store and separate access where the incident warrants it. Do not place tokens, raw secrets or unrelated personal data in the packet.
+
+Do not run a repair query first and reconstruct its effects later. Record the query version, database snapshot or transaction boundary, row count, and known blind spots. Use a read-only query and a narrowly scoped account to identify candidate keys. If collecting the evidence could overload a damaged database, sample only where justified, limit query cost, and mark the affected population as unknown rather than guessing.
+
+#### Build a selective repair plan
+
+Choose the authoritative source for each field. It may be an append-only business event history, an external receipt, an immutable object version, or a restored pre-incident copy. A replica is not independent evidence if it copied the same bad update. State what source establishes identity, value, ordering, and deletion. A row count, checksum over the current table, or “latest timestamp” alone does not prove the right owner or preserve later legitimate changes.
+
+Derive the desired state from that source, then compare it with the current target by a stable business key. For every proposed change create a manifest row with: incident and repair IDs; tenant and record key; current value and version; desired value and source version; source evidence reference; preimage and postimage digests; reason; and whether the operation changes an external effect. Include records expected to remain unchanged in the reconciliation report. Exclude fields or keys for which the authority is uncertain. A disagreement becomes an explicit exception, not an automatic “last write wins.”
+
+Review the manifest before execution. Check that the selection is neither too broad nor missing known affected keys. Run uniqueness, foreign-key, capacity and domain-invariant checks against the proposed result. Produce a dry-run summary by tenant and change type, including creates, updates, deletions, skipped newer versions and conflicts. Have a second authorized person compare the planned changes with the source evidence. If the source copy is incomplete, the query was taken during concurrent writes, or the repair could change a legal/audit record, stop and resolve that condition first.
+
+Apply with a stable repair ID and compare-and-set conditions on the expected preimage or version. The repair must fail closed if the row changed after review. Make the target update and a durable repair-journal entry in the same database transaction when possible. If the result is not one atomic transaction, checkpoint each idempotent batch and record its range, counts and manifest hash; restart from verified checkpoints. Limit the batch size so locks, WAL, replication lag and user latency stay inside measured bounds. Do not write a lower source revision over a newer valid target. If an expected preimage no longer matches, abort the batch, preserve the mismatch, and create a newly reviewed manifest. Never silently regenerate the plan against changed state and continue under the old approval.
+
+[RFC 9110](https://www.rfc-editor.org/rfc/rfc9110#section-9.2.2) calls a method idempotent when repeating identical requests has the same intended server effect as making one. Responses can differ. HTTP safety is a separate property. For this repair, preserve the same operation ID and verify the target state on retry. The local drill in the companion’s `13-recovery` directory demonstrates a wrong value, a missing row, a newer legitimate row, a changed preimage, a pre-commit crash, and an ambiguous successful reply. It checks the repaired projection against a separate event-history table in an isolated SQLite snapshot. Both tables share the same origin. Agreement can survive a common error. For that claim, use an independently controlled source and compare its separately retained receipt or digest. Run it with one command:
+
+```sh
+python3 13-recovery/repair_drill.py --out my-recovery
+```
+
+The drill is a learning fixture, not production repair code. It uses SQLite’s transaction behavior and local hash checks, but it has no production authentication, source signatures, concurrent writer, WORM storage, or real external provider. Its useful lesson is the process: preserve the evidence, compare the preimage, make a bounded idempotent change, survive a lost response, and validate independently.
+
+#### Try to make a wrong repair pass
+
+Run `python3 13-recovery/test_evidence.py` from the companion root. Five tests cover missing evidence, shared errors and the execution of the repair itself.
+
+**Missing evidence.** Delete the source history for a seat that still exists in the target. An earlier draft treated absence as an instruction to delete. The corrected planner stops. The executor also rejects a proposed deletion even if its local digest matches. Require positive evidence such as an authorized deletion event, or establish that a complete authoritative snapshot explicitly defines absence as deletion. If both sides omit the key, use a separately maintained inventory. A third test changes the second target after review and checks that the first write rolls back too.
+
+**Shared error.** Give the event and projection the same wrong owner. Recompute the local event hash. The projection now passes the replay check. A separately specified receipt still disagrees. The receipt in the test is a fixed expected value. In an incident you need provenance, custody and a cutoff for the real evidence. Hold the disputed key until an owner resolves it. A digest created after the error only tells you whether the bytes changed afterward.
+
+**Check the test harness.** Python can remove `assert` statements under `-O`. An earlier exercise placed a repair call inside an assertion. The program could report success without committing. The current version executes each write explicitly. A regression test launches an optimized subprocess, then reopens the database and checks both repaired owners and the journal. For the other short Python examples, keep assertions enabled. See the [Python language reference](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement).
+
+The main fixture closes its only writer before copying the file. For a live SQLite database, follow the [backup API](https://www.sqlite.org/backup.html) or another documented consistent snapshot procedure. Copying a live main file alone can miss committed WAL data.
+
+#### Reconcile external effects and report what remains unknown
+
+A database repair does not retract a sent email, reverse a charge, recall bytes already downloaded, or restore a message consumed by another service. Compare outbox/inbox records and provider receipts by the original intent ID. Classify each effect as not sent, sent once, duplicated, uncertain, or compensated. Ask the owner of the external system to reconcile ambiguous cases. Use a forward correction when reversal would discard later valid work. Do not replay every outbox row from a restored point until effects after that point have been reconciled; otherwise a valid old operation can be delivered twice.
+
+After repair, execute independent checks against the agreed authority: exact affected keys and versions; domain constraints; ownership/tenant rules; references to object versions; authorization paths; pending intents; and external-effect disposition. Use both positive and negative probes. A query returning no duplicate active seats only rules out duplicate rows visible in that snapshot. It cannot establish that a lost intent was recorded or that no earlier unauthorized disclosure occurred. Record what the check could not observe.
+
+Quantify uncertainty instead of converting it to zero. Report counts of confirmed good, confirmed bad, unresolved, and not yet observed outcomes, with denominator, interval, time zone, source freshness and query version. If a backup marker was written every minute and the last verified marker is 09:57 for a 10:00 failure, the nominal point gap is three minutes; it does not identify the exact lost transaction set. Reconcile transaction IDs or receipts to establish that set. For silent corruption, also bound when it began and which later writes may be tainted. If only a sample can be checked, give the sampling method and state which groups remain unexamined.
+
+#### Check the recovery math before promising a reopening time
+
+Recovery time is not just restore time. Add diagnosis, access/key retrieval, provisioning, base restore, WAL replay, data validation, permission checks, route changes, cache warmup, backlog clearance and user-visible confirmation when they occur sequentially. Parallel work contributes the longest critical path, but may compete for disk, network, CPU or database I/O. A 240 GB copy at useful 100 MB/s takes 40 minutes before decompression, replay or checks; it cannot satisfy a 30-minute target if the copy must finish before serving. Measure actual useful bandwidth and restore on comparable storage.
+
+For a workflow spanning several stores, find the latest **jointly recoverable** state. Check a common commit marker or demonstrate a consistent replay. Independently recent backups may disagree about a committed payment. Let $t_f$ be disruption onset, $t_p$ the latest valid recoverable point at or before it and $t_s$ the time the agreed service checks pass. Apply the targets from [13.6](#sec-13-6).
+
+$$
+t_f-t_p\le RPO,\qquad t_s-t_f\le RTO.
+$$
+
+If a repair has $Q$ records and safely completes $\mu_r$ records/s while new comparable work arrives at $\lambda$ records/s, the fluid estimate to clear it is $Q/(\mu_r-\lambda)$ only when $\mu_r>\lambda$. This estimate assumes both rates persist. Faster service or lighter arrivals can shorten it. Conflicts, rate limits and verification can lengthen it. Suppose a restore leaves 7,200 accepted intents to reconcile, normal arrivals continue at 40/s, and the repair path completes 60 useful records/s. The excess is 20/s, so the nominal clearance time is 360 seconds, not 120. Clearing the excess within two minutes while keeping up with arrivals requires at least $40+7200/120=100$ useful records/s. At 60/s, a FIFO worker pool could finish the original records in two minutes while 4,800 newer ones accumulate. Specify which deadline matters.
+
+Count work lost to the incident separately from work waiting to be replayed. A replay can preserve correctness while failing freshness. At each phase, compare the oldest item’s age with its own deadline. Include the time needed to reconcile user questions and external effects if the RTO is meant to describe usable business service rather than a green database.
+
+#### Resume in bounded phases
+
+Reopen only when the selected state, single-writer authority, credentials, permissions, object references, and independent checks are accepted by named owners. Then proceed in stages:
+
+1. **Read-only verification.** Keep mutations and external sends disabled. Have an operator outside the repair team run the agreed probes and reconcile a sample of intents.
+2. **Small cohort.** Enable a limited tenant or operation class with explicit rate and concurrency bounds. Preserve status lookup and an immediate stop control. Watch timely correct outcomes, unresolved IDs, lock/pool waits, queue age and external effect receipts.
+3. **Controlled expansion.** Increase one dimension at a time. Hold when samples are too small, a mismatch appears, or the repair queue stops draining. Keep enough capacity to process new critical work and recovery work.
+4. **Full service and reconciliation.** Resume ordinary traffic only after the representative cohort passes and the remaining backlog has a bounded owner and deadline. Recheck after a normal peak. Re-enable optional work and automation separately.
+
+Close the incident only when user-visible outcomes are verified, affected intents are resolved or explicitly assigned, external effects are reconciled, the repair manifest and evidence are retained, temporary access and containment are removed, and another operator can explain the recovery. A healthy process, an empty queue, a successful `COMMIT`, a passing restore command, or a closed circuit is not enough by itself. Record residual uncertainty and the conditions that would reopen the incident. NIST’s [SP 800-184 recovery guide](https://csrc.nist.gov/pubs/sp/800/184/final) emphasizes planned, tested, and improved recovery; use the drill result to change the next procedure rather than merely archive it.
