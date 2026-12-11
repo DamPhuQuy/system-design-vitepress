@@ -1,0 +1,5 @@
+tenant,term,ticket,revision,action,team
+east,2026B,007,5,delete,
+east,2026B,007,4,upsert,finance
+east,2026B,008,2,upsert,advising
+east,2026B,008,2,upsert,advising

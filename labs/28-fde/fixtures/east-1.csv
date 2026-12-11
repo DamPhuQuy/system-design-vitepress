@@ -1,0 +1,3 @@
+tenant,term,ticket,revision,action,team
+east,2026B,007,1,upsert,registrar
+east,2026B,008,1,upsert,finance

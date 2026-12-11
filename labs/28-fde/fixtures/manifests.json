@@ -1,0 +1,20 @@
+{
+  "east-1.csv": {
+    "tenant": "east",
+    "sequence": 1,
+    "rows": 2,
+    "sha256": "4be1b2103056a4e20167719e0b94295512190822d4712cfd7c50f6b0d92a3329"
+  },
+  "east-2.csv": {
+    "tenant": "east",
+    "sequence": 2,
+    "rows": 4,
+    "sha256": "1a2e7f306ee486da953b7f74df7c92450b61c7c167da9a3f868f72c0e2f062d4"
+  },
+  "west-1.csv": {
+    "tenant": "west",
+    "sequence": 1,
+    "rows": 2,
+    "sha256": "bccddba695eee9780079f1bc46a3f5520733581c42869424f260dcf285098522"
+  }
+}

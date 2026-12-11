@@ -1,0 +1,3 @@
+tenant,term,ticket,revision,action,team
+west,2026B,007,1,upsert,finance
+west,2026B,009,1,upsert,registrar
