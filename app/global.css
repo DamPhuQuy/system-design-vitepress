@@ -49,8 +49,12 @@
   cursor: pointer;
 }
 
-.dark .book-content .shiki,
-.dark .book-content .shiki span {
+.book-content pre.shiki {
+  color: var(--shiki-light);
+  background-color: var(--shiki-light-bg);
+}
+
+.dark .book-content pre.shiki {
   color: var(--shiki-dark);
   background-color: var(--shiki-dark-bg);
 }

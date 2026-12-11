@@ -243,6 +243,15 @@ async function verifyRendered(manifest, combined) {
   if (renderedSvgImages !== 9) fail(`Expected 9 rendered SVG diagrams, found ${renderedSvgImages}`)
   if (renderedMath !== sourceMath) fail(`Rendered ${renderedMath} KaTeX expressions for ${sourceMath} source expressions`)
   if (/class="[^"]*katex-error/i.test(allHtml)) fail('Rendered math contains a KaTeX error')
+  const highlightedBlocks = [...allHtml.matchAll(/<pre class="shiki [^"]*"[^>]*>[\s\S]*?<\/pre>/g)]
+  if (!highlightedBlocks.length) fail('The rendered site has no highlighted code blocks')
+  for (const [block] of highlightedBlocks) {
+    const [openingTag] = block.split('>', 1)
+    if (!openingTag.includes('--shiki-light-bg:') || !openingTag.includes('--shiki-dark-bg:') ||
+        /style="(?:[^"]*;)?(?:color|background-color):/.test(block)) {
+      fail('Shiki code must use theme variables for light and dark colors')
+    }
+  }
   console.log(`Syntax checks passed: 806 authored fragment links, ${sourceMermaid} source Mermaid blocks, ${renderedSvgImages} SVG diagrams, ${renderedMath} rendered math expressions`)
 }
 

@@ -113,6 +113,7 @@ export async function renderPage(tokens, env) {
     highlight: (source, lang) => languages.includes(lang) ? code.codeToHtml(source, {
       lang,
       themes: { light: "github-light", dark: "github-dark" },
+      defaultColor: false,
     }) : "",
   }, env);
 }
